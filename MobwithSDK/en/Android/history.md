@@ -2,7 +2,12 @@
 
 This page lists the version history of the Android SDK.
 
-### 1.0.123 <span class="release-date">2026-11-25</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.0.124 <span class="release-date">2026-11-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Updated the Google ad initialization and load logic.
+- Updated the `onSplashAdFailToReceived` logic of the splash ad.
+
+### 1.0.123 <span class="release-date">2026-11-25</span> <!-- {docsify-ignore} -->
 
 - Fixed an issue where a native ad was reported as loaded even though the ad view was not rendered.
 

@@ -2,7 +2,12 @@
 
 Android SDK의 버전별 변경 이력입니다.
 
-### 1.0.123 <span class="release-date">2026-11-25</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.0.124 <span class="release-date">2026-11-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- 구글 광고 초기화 및 로드 로직 수정
+- 스플래시 광고 `onSplashAdFailToReceived` 로직 수정
+
+### 1.0.123 <span class="release-date">2026-11-25</span> <!-- {docsify-ignore} -->
 
 - 네이티브 광고에서 광고 뷰가 그려지지 않았는데 로드 성공으로 처리되던 문제 수정
 
