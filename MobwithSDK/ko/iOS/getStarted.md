@@ -17,8 +17,8 @@ Objective-C 프로젝트의 경우 [Project Configuration](/iOS/installation_oth
 
 | 설치 방식 | 최신 버전 | 설치 방법 |
 |---|---|---|
-| SPM | 1.3.39 | [SPM을 이용하여 설치](/iOS/installation_base?id=spm을-이용하여-설치) |
-| CocoaPods | 1.3.39 | [CocoaPods를 이용하여 설치](/iOS/installation_base?id=cocoapods를-이용하여-설치) |
+| SPM | 1.3.40 | [SPM을 이용하여 설치](/iOS/installation_base?id=spm을-이용하여-설치) |
+| CocoaPods | 1.3.40 | [CocoaPods를 이용하여 설치](/iOS/installation_base?id=cocoapods를-이용하여-설치) |
 
 !> CocoaPods 공식 저장소의 지원 종료에 따라 CocoaPods를 통한 배포는 향후 중단될 예정입니다. 새로 연동하시는 경우 SPM 설치를 권장드리며, 자세한 내용은 [CocoaPods를 이용하여 설치](/iOS/installation_base?id=cocoapods를-이용하여-설치)를 참고 바랍니다.
 

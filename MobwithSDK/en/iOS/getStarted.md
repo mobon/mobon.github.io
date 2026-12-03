@@ -17,8 +17,8 @@ For Objective-C projects, please refer to the additional settings in [Project Co
 
 | Installation Method | Latest Version | How to Install |
 |---|---|---|
-| SPM | 1.3.39 | [Install Using SPM](/iOS/installation_base?id=install-using-swift-package-manager-spm) |
-| CocoaPods | 1.3.39 | [Install Using CocoaPods](/iOS/installation_base?id=install-using-cocoapods) |
+| SPM | 1.3.40 | [Install Using SPM](/iOS/installation_base?id=install-using-swift-package-manager-spm) |
+| CocoaPods | 1.3.40 | [Install Using CocoaPods](/iOS/installation_base?id=install-using-cocoapods) |
 
 !> As the official CocoaPods repository is ending support, distribution via CocoaPods will be discontinued in the future. For new integrations, we recommend installing with SPM. For details, see [Install Using CocoaPods](/iOS/installation_base?id=install-using-cocoapods).
 

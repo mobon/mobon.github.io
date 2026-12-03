@@ -2,7 +2,11 @@
 
 Version history of the iOS SDK.
 
-### 1.3.39 (Additional) <span class="release-date">2026-11-19</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.3.40 <span class="release-date">2026-12-03</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- General stability improvements and minor bug fixes
+
+### 1.3.39 (Additional) <span class="release-date">2026-11-19</span> <!-- {docsify-ignore} -->
 
 - Released MobWithAdFitAdapter SPM 1.0.0 (AdFit SDK 3.22.7 / MobWith SDK 1.3.39, see [Adapter Compatibility](/iOS/adapter_compatibility.md))
 - The AdFit Adapter will be distributed via SPM only from now on
