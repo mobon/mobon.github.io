@@ -2,7 +2,12 @@
 
 This page lists the version history of the Android SDK.
 
-### 1.0.124 <span class="release-date">2026-11-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.0.125 <span class="release-date">2026-12-03</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Fixed the screen orientation of the interstitial ad (`InterstitialAdActivity`) and reward ad (`RewardVideoAdActivity`) to portrait.
+- Updated the storage and refresh logic of the advertising ID (ADID).
+
+### 1.0.124 <span class="release-date">2026-11-30</span> <!-- {docsify-ignore} -->
 
 - Updated the Google ad initialization and load logic.
 - Updated the `onSplashAdFailToReceived` logic of the splash ad.

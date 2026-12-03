@@ -2,7 +2,12 @@
 
 Android SDK의 버전별 변경 이력입니다.
 
-### 1.0.124 <span class="release-date">2026-11-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.0.125 <span class="release-date">2026-12-03</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- 전면 광고(`InterstitialAdActivity`)와 리워드 광고(`RewardVideoAdActivity`) 화면을 세로로 고정
+- 광고 ID(ADID) 저장 및 갱신 로직 수정
+
+### 1.0.124 <span class="release-date">2026-11-30</span> <!-- {docsify-ignore} -->
 
 - 구글 광고 초기화 및 로드 로직 수정
 - 스플래시 광고 `onSplashAdFailToReceived` 로직 수정
