@@ -65,8 +65,48 @@
           var SUN = '<svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
           var MOON = '<svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
           var THEME_BTN = '<button type="button" class="theme-toggle" title="Toggle light / dark mode" aria-label="Toggle light / dark mode">' + SUN + MOON + '</button>';
+          // 언어 전환 시 스크롤 위치 유지 (ko / en은 글 길이가 달라 픽셀 대신 "몇 번째 제목"을 기준으로 맞춤)
+          var SCROLL_KEY = 'mobwith-guide-scroll';
+          var visibleHeadings = function () {
+            var list = document.querySelectorAll('.markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4');
+            return Array.prototype.filter.call(list, function (h) { return h.offsetParent !== null; });
+          };
           document.addEventListener('click', function (e) {
             if (e.target.closest && e.target.closest('.theme-toggle')) window.toggleGuideTheme();
+            var langLink = e.target.closest && e.target.closest('a.lang-opt');
+            if (langLink) {
+              var heads = visibleHeadings();
+              var idx = -1;
+              for (var i = 0; i < heads.length; i++) {
+                if (heads[i].getBoundingClientRect().top <= 80) idx = i; else break;
+              }
+              try {
+                sessionStorage.setItem(SCROLL_KEY, JSON.stringify({
+                  path: vm.route.path,
+                  idx: idx,
+                  offset: idx >= 0 ? heads[idx].getBoundingClientRect().top : 0,
+                  ratio: window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)
+                }));
+              } catch (err) {}
+            }
+          });
+          hook.doneEach(function () {
+            var saved;
+            try {
+              saved = JSON.parse(sessionStorage.getItem(SCROLL_KEY));
+              sessionStorage.removeItem(SCROLL_KEY);
+            } catch (err) {}
+            if (!saved || saved.path !== vm.route.path) return;
+            var restore = function () {
+              var heads = visibleHeadings();
+              if (saved.idx >= 0 && heads[saved.idx]) {
+                window.scrollTo(0, heads[saved.idx].getBoundingClientRect().top + window.scrollY - saved.offset);
+              } else if (saved.idx >= 0) {
+                window.scrollTo(0, saved.ratio * (document.documentElement.scrollHeight - window.innerHeight));
+              }
+            };
+            restore();
+            setTimeout(restore, 300); // 이미지 로딩으로 높이가 바뀌는 경우 한 번 더 맞춤
           });
           hook.afterEach(function (html) {
             html = html.replace(/<p>\s*🌐[\s\S]*?<\/p>/, '');

@@ -2,7 +2,11 @@
 
 Version history of the iOS SDK.
 
-### 1.3.40 <span class="release-date">2026-12-03</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.3.41 <span class="release-date">2026-12-10</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Improved banner ad loading performance
+
+### 1.3.40 <span class="release-date">2026-12-03</span> <!-- {docsify-ignore} -->
 
 - General stability improvements and minor bug fixes
 

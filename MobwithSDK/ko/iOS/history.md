@@ -2,7 +2,11 @@
 
 iOS SDK의 버전별 변경 이력입니다.
 
-### 1.3.40 <span class="release-date">2026-12-03</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.3.41 <span class="release-date">2026-12-10</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- 배너 광고 로딩 성능 개선
+
+### 1.3.40 <span class="release-date">2026-12-03</span> <!-- {docsify-ignore} -->
 
 - 기타 기능 안정화 및 마이너 오류 수정
 

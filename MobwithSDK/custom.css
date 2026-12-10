@@ -30,6 +30,8 @@
     --sb-text-strong: #111827;
     --release-deprecated-text: #6b7280;
     --release-deprecated-border: #9ca3af;
+    --toggle-bg: rgba(255, 255, 255, 0.92);
+    --toggle-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
 html[data-theme="dark"] {
@@ -59,6 +61,8 @@ html[data-theme="dark"] {
     --sb-text-strong: #ffffff;
     --release-deprecated-text: #a8a8a8;
     --release-deprecated-border: #6b6b6b;
+    --toggle-bg: rgba(51, 51, 51, 0.92);
+    --toggle-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
 /* 테이블 행 배경색 제거 */
@@ -110,12 +114,31 @@ table tr {
 } */
 
 
-/* 언어 전환 토글 (KO / EN) */
+/* 언어 전환 토글 (KO / EN) + 라이트 / 다크 모드 버튼 - 화면 우측 상단에 고정 (플로팅) */
 .markdown-section .lang-toggle {
+    position: fixed;
+    top: 12px;
+    right: 16px;
+    z-index: 30;
     display: flex;
-    justify-content: flex-end;
     align-items: center;
-    margin: 0 0 8px;
+    padding: 6px 8px;
+    border: 1px solid var(--lang-border);
+    border-radius: 10px;
+    background-color: var(--toggle-bg);
+    box-shadow: var(--toggle-shadow);
+}
+
+/* 토글이 본문 흐름에서 빠진 만큼 위쪽 여백 확보 (맨 위에서 제목과 겹치지 않도록) */
+.markdown-section {
+    padding-top: 64px;
+}
+
+@media (max-width: 600px) {
+    .markdown-section .lang-toggle {
+        top: 8px;
+        right: 8px;
+    }
 }
 
 .markdown-section .lang-icon {
