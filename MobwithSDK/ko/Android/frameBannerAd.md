@@ -156,6 +156,7 @@ frameBannerView.loadAd();
 | `loadAd()` | 광고 요청 |
 | `setMobwithAdCategoryModel(MobwithAdCategoryModel categoryModel)` | 카테고리 타겟팅 광고 기능 |
 | `performAdClicked()` | 광고 클릭 이벤트 발생 |
+| `destroy()` | 진행 중인 광고 로드를 취소하고 광고 리소스를 해제합니다. 화면 종료 시 호출해 주세요. (SDK 1.0.126 이상) |
 
 ## MobwithFrameBannerView 파라미터 정의 (Native Layout)
 

@@ -156,6 +156,7 @@ frameBannerView.loadAd();
 | `loadAd()` | Request an ad |
 | `setMobwithAdCategoryModel(MobwithAdCategoryModel categoryModel)` | Category targeting ad feature |
 | `performAdClicked()` | Trigger an ad click event |
+| `destroy()` | Cancels the ad load in progress and releases ad resources. Call it when the screen is closed. (SDK 1.0.126 or later) |
 
 ## MobwithFrameBannerView Parameter Definitions (Native Layout)
 

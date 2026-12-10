@@ -2,7 +2,13 @@
 
 This page lists the version history of the Android SDK.
 
-### 1.0.125 <span class="release-date">2026-12-03</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.0.126 <span class="release-date">2026-12-10</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Improved the parallel call logic for script ads.
+- Updated the advertising ID (ADID) logic.
+- Added `destroy()` to `MobwithFrameBannerView`.
+
+### 1.0.125 <span class="release-date">2026-12-03</span> <!-- {docsify-ignore} -->
 
 - Fixed the screen orientation of the interstitial ad (`InterstitialAdActivity`) and reward ad (`RewardVideoAdActivity`) to portrait.
 - Updated the storage and refresh logic of the advertising ID (ADID).

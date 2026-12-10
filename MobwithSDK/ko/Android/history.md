@@ -2,7 +2,13 @@
 
 Android SDK의 버전별 변경 이력입니다.
 
-### 1.0.125 <span class="release-date">2026-12-03</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.0.126 <span class="release-date">2026-12-10</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- 스크립트 광고 병렬 호출 로직 개선
+- 광고 ID(ADID) 관련 로직 수정
+- `MobwithFrameBannerView`에 `destroy()` 추가
+
+### 1.0.125 <span class="release-date">2026-12-03</span> <!-- {docsify-ignore} -->
 
 - 전면 광고(`InterstitialAdActivity`)와 리워드 광고(`RewardVideoAdActivity`) 화면을 세로로 고정
 - 광고 ID(ADID) 저장 및 갱신 로직 수정

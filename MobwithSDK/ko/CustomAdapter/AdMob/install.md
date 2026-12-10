@@ -26,16 +26,19 @@ Android는 AdMob Adapter, AdMob SDK, MobWith SDK를 함께 추가하고, iOS는 
 
 app 모듈의 `build.gradle(.kts)` 파일 `dependencies` 블록에 추가합니다.
 
+!> AdMob Adapter Android 1.0.1부터 **필요한 MobWith SDK 최소 버전이 올라갔습니다.**<br>
+이전 버전의 MobWith SDK를 사용하고 있다면 MobWith SDK를 아래 버전 이상으로 먼저 업데이트한 뒤 Adapter를 업데이트해 주세요.
+
 ```kotlin
 // AdMob Mediation Adapter
-implementation("io.github.mobon:MobwithAdMobMediationAdapter:1.0.0-alpha2")
+implementation("io.github.mobon:MobwithAdMobMediationAdapter:1.0.1")
 
 // AdMob SDK
 implementation("com.google.android.gms:play-services-ads:24.2.0")
 implementation("com.google.android.gms:play-services-ads-identifier:17.0.0")
 
-// MobWith SDK
-implementation("io.github.mobon:mobwithSDK:1.0.80")
+// MobWith SDK (최소 1.0.125)
+implementation("io.github.mobon:mobwithSDK:1.0.125")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
 
