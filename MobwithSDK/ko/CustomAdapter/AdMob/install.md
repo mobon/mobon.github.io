@@ -24,6 +24,15 @@ Android는 AdMob Adapter, AdMob SDK, MobWith SDK를 함께 추가하고, iOS는 
 
 #### **Android**
 
+project 모듈의 `build.gradle(project)` 파일 `repositories` 블록에 추가합니다.
+
+maven {
+    url 'https://maven.mobwithad.com/ad/maven-repo/'
+    content {
+        includeGroup 'io.github.mobon'
+    }
+}
+
 app 모듈의 `build.gradle(.kts)` 파일 `dependencies` 블록에 추가합니다.
 
 !> AdMob Adapter Android 1.0.1부터 **필요한 MobWith SDK 최소 버전이 올라갔습니다.**<br>
