@@ -89,7 +89,7 @@ MobileAds.initialize(context, new OnInitializationCompleteListener() {
 });
 ```
 
-Check the logs in Logcat with the `Admob` tag. If the State of `com.mobwith.admopmediation.AdmobMediationAdapter` is **READY**, the SDK has been installed correctly.
+Check the logs in Logcat with the `Admob` tag. If the State of `com.mobwith.admobmediation.AdmobMediationAdapter` is **READY**, the SDK has been installed correctly.
 
 ![Android Adapter installation check](./img/admob_3rd_init_android.png)
 

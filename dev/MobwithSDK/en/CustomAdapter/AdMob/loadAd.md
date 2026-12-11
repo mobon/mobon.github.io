@@ -73,7 +73,7 @@ On the mapping input screen, press **Add mapping** to add another set of input f
 #### **Android**
 
 ```text
-com.mobwith.admopmediation.AdmobMediationAdapter
+com.mobwith.admobmediation.AdmobMediationAdapter
 ```
 
 #### **iOS**

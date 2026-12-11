@@ -89,7 +89,7 @@ MobileAds.initialize(context, new OnInitializationCompleteListener() {
 });
 ```
 
-Logcat에서 `Admob` 태그로 로그를 확인합니다. `com.mobwith.admopmediation.AdmobMediationAdapter`의 State가 **READY**로 표시되면 정상적으로 설치된 것입니다.
+Logcat에서 `Admob` 태그로 로그를 확인합니다. `com.mobwith.admobmediation.AdmobMediationAdapter`의 State가 **READY**로 표시되면 정상적으로 설치된 것입니다.
 
 ![Android Adapter 설치 확인](./img/admob_3rd_init_android.png)
 

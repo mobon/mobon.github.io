@@ -73,7 +73,7 @@ AdMob 광고 송출이 적용되어 있지 않다면 [Android](https://developer
 #### **Android**
 
 ```text
-com.mobwith.admopmediation.AdmobMediationAdapter
+com.mobwith.admobmediation.AdmobMediationAdapter
 ```
 
 #### **iOS**
