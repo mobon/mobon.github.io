@@ -24,6 +24,17 @@ On Android, add the AdMob Adapter, the AdMob SDK, and the MobWith SDK together. 
 
 #### **Android**
 
+Add the following to the `repositories` block of your project-level `build.gradle(project)` file.
+
+```groovy
+maven {
+    url 'https://maven.mobwithad.com/ad/maven-repo/'
+    content {
+        includeGroup 'io.github.mobon'
+    }
+}
+```
+
 Add the following to the `dependencies` block of your app module's `build.gradle(.kts)` file.
 
 !> Starting with AdMob Adapter Android 1.0.1, **the minimum required MobWith SDK version has been raised.**<br>
