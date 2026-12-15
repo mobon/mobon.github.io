@@ -45,16 +45,73 @@ allprojects {
 
 #### <span class="step-label">STEP 2</span>Add dependencies
 
-Add `com.google.android.gms:play-services-ads-identifier` and the latest version of the MobWith SDK to your app-level `build.gradle`.
+Add `com.google.android.gms:play-services-ads-identifier` and the latest version of the MobWith SDK to your app-level `build.gradle`. The configuration differs depending on the SDK version you use.
+
+##### SDK 1.1.1 or later
 
 ```groovy
-  dependencies {
+dependencies {
+    implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
+    implementation 'io.github.mobon:mobwithSDK:1.1.1'
+    implementation 'com.github.Dimezis:BlurView:version-3.2.0'
+}
+```
+
+?> Starting with SDK 1.1.1, the Google ad integration has been separated into its own adapter. To serve Google ads, add the adapter and the Google ad SDK in STEP 3 below.
+
+##### SDK 1.0.126 or earlier
+
+```groovy
+dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
     implementation 'com.google.android.gms:play-services-ads:25.4.0'
     implementation 'io.github.mobon:mobwithSDK:1.0.126'
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```
+
+#### <span class="step-label">STEP 3</span>Add the Google ad adapter (SDK 1.1.1 or later)
+
+Starting with SDK 1.1.1, the Google ad adapter has been separated to support the Google SDK NextGen.<br>
+Add one adapter that matches the Google ad SDK version used in your app, together with the Google ad SDK, to your app-level `build.gradle`.
+
+!> Add **only one** of the adapters. If no adapter is added, Google ads will not be served.
+
+<!-- tabs:start -->
+
+#### **Existing Google SDK**
+
+```groovy
+implementation 'io.github.mobon:mobwithGoogleAdapter:1.0.1'
+implementation 'com.google.android.gms:play-services-ads:25.4.0'
+```
+
+#### **NextGen**
+
+```groovy
+implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.0.1'
+implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0'
+```
+
+<!-- tabs:end -->
+
+##### Additional setup when using NextGen
+
+NextGen (`ads-mobile-sdk`) bundles the `com.google.android.gms.ads.*` classes itself, so the build fails with a Duplicate class error if the existing Google ad artifacts (such as `play-services-ads`) are also included.<br>
+The `com.google.ads.mediation:*` mediation adapters pull in `play-services-ads` as a transitive dependency, so add the following code to your app-level `build.gradle` to exclude it.
+
+```groovy
+configurations.configureEach {
+    exclude group: 'com.google.android.gms', module: 'play-services-ads'
+    exclude group: 'com.google.android.gms', module: 'play-services-ads-api'
+    exclude group: 'com.google.android.gms', module: 'play-services-ads-lite'
+}
+```
+
+!> `play-services-ads-identifier` is a separate artifact used for the advertising ID (ADID), so **do not exclude it.**<br>
+When you switch back to the existing Google SDK (`MobwithGoogleAdapter`), be sure to remove (or comment out) this code.
+
+?> If you are updating from an earlier version, refer to the [Migration Guide](/Android/migration-guide.md).
 
 ## Permissions
 
@@ -389,6 +446,8 @@ You need to add Manifest attributes to serve ADMANAGER ads.
     implementation("com.google.android.gms:play-services-ads:25.4.0")
 ```
 
+!> With SDK 1.1.1 or later, add the Google ad adapter and the Google ad SDK in STEP 3 of the [Gradle Configuration](/Android/installation?id=gradle-configuration) instead of the dependency above. For details, refer to the [Migration Guide](/Android/migration-guide.md).
+
 ### Adding the Admob Mediation SDK
 
 To serve Admob Mediation ads, refer to the [Admob SDK](https://developers.google.com/admob/android/choose-networks?hl=ko) guide.
@@ -400,6 +459,8 @@ You must implement the Admob SDK in `build.gradle`. (Optimized for `com.google.a
 ```groovy
     implementation("com.google.android.gms:play-services-ads:25.4.0")
 ```
+
+!> With SDK 1.1.1 or later, add the Google ad adapter and the Google ad SDK in STEP 3 of the [Gradle Configuration](/Android/installation?id=gradle-configuration) instead of the dependency above. For details, refer to the [Migration Guide](/Android/migration-guide.md).
 
 ##### Manifest configuration
 

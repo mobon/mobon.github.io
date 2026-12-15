@@ -6,7 +6,7 @@ MobWith SDK를 Android 앱에 연동하기 위한 지원 환경, 최신 버전, 
 
 | 항목 | 요구 사항 |
 |---|---|
-| Minimum SDK Version | Android 23 |
+| Minimum SDK Version | Android 24 |
 | Compile SDK Version | Android 34 |
 | Build Tool | Android Studio |
 | AndroidX | 사용 권장 |
@@ -15,7 +15,7 @@ MobWith SDK를 Android 앱에 연동하기 위한 지원 환경, 최신 버전, 
 
 | 최신 버전 | 설치 방법 |
 |---|---|
-| 1.0.126 | [SDK Installation](/Android/installation.md) |
+| 1.1.1 | [SDK Installation](/Android/installation.md) |
 
 버전별 변경 내역은 [History](/Android/history.md)를 참고 바랍니다.
 

@@ -35,21 +35,23 @@ maven {
 
 app 모듈의 `build.gradle(.kts)` 파일 `dependencies` 블록에 추가합니다.
 
-!> AdMob Adapter Android 1.0.1부터 **필요한 MobWith SDK 최소 버전이 올라갔습니다.**<br>
+!> AdMob Adapter Android 1.0.2부터 **AdMob SDK(NextGen)와 MobWith SDK 1.1.1 이상이 필요합니다.**<br>
 이전 버전의 MobWith SDK를 사용하고 있다면 MobWith SDK를 아래 버전 이상으로 먼저 업데이트한 뒤 Adapter를 업데이트해 주세요.
 
 ```kotlin
 // AdMob Mediation Adapter
-implementation("io.github.mobon:MobwithAdMobMediationAdapter:1.0.1")
+implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.2")
 
-// AdMob SDK
-implementation("com.google.android.gms:play-services-ads:24.2.0")
+// AdMob SDK (NextGen)
+implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0")
 implementation("com.google.android.gms:play-services-ads-identifier:17.0.0")
 
-// MobWith SDK (최소 1.0.125)
-implementation("io.github.mobon:mobwithSDK:1.0.125")
+// MobWith SDK (최소 1.1.1)
+implementation("io.github.mobon:mobwithSDK:1.1.1")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
+
+!> NextGen은 기존 `play-services-ads`와 함께 사용할 수 없습니다. 기존 구글 광고 아티팩트가 포함되어 있다면 [Migration Guide](/Android/migration-guide.md)의 STEP 3를 참고하여 제외해 주세요.
 
 #### **iOS**
 

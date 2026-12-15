@@ -37,21 +37,23 @@ maven {
 
 Add the following to the `dependencies` block of your app module's `build.gradle(.kts)` file.
 
-!> Starting with AdMob Adapter Android 1.0.1, **the minimum required MobWith SDK version has been raised.**<br>
+!> Starting with AdMob Adapter Android 1.0.2, **the AdMob SDK (NextGen) and MobWith SDK 1.1.1 or later are required.**<br>
 If you are using an older version of the MobWith SDK, update the MobWith SDK to the version below or higher first, and then update the Adapter.
 
 ```kotlin
 // AdMob Mediation Adapter
-implementation("io.github.mobon:MobwithAdMobMediationAdapter:1.0.1")
+implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.2")
 
-// AdMob SDK
-implementation("com.google.android.gms:play-services-ads:24.2.0")
+// AdMob SDK (NextGen)
+implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0")
 implementation("com.google.android.gms:play-services-ads-identifier:17.0.0")
 
-// MobWith SDK (minimum 1.0.125)
-implementation("io.github.mobon:mobwithSDK:1.0.125")
+// MobWith SDK (minimum 1.1.1)
+implementation("io.github.mobon:mobwithSDK:1.1.1")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
+
+!> NextGen cannot be used together with the existing `play-services-ads`. If the existing Google ad artifacts are included, exclude them by following STEP 3 of the [Migration Guide](/Android/migration-guide.md).
 
 #### **iOS**
 

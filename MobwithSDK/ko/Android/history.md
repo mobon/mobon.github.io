@@ -2,7 +2,13 @@
 
 Android SDK의 버전별 변경 이력입니다.
 
-### 1.0.126 <span class="release-date">2026-12-10</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.1 <span class="release-date">2026-12-15</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Google SDK NextGen 대응을 위해 구글 광고 Adapter(`MobwithGoogleAdapter`, `MobwithGoogleAdapterNextGen`)를 분리
+  - 구글 광고를 송출하려면 사용하는 구글 광고 SDK에 맞는 Adapter를 추가해야 합니다. 자세한 내용은 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
+- NextGen 사용 시 구글 광고 아티팩트 제외 설정 필요
+
+### 1.0.126 <span class="release-date">2026-12-10</span> <!-- {docsify-ignore} -->
 
 - 스크립트 광고 병렬 호출 로직 개선
 - 광고 ID(ADID) 관련 로직 수정

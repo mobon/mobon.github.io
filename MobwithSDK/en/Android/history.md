@@ -2,7 +2,13 @@
 
 This page lists the version history of the Android SDK.
 
-### 1.0.126 <span class="release-date">2026-12-10</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.1 <span class="release-date">2026-12-15</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Separated the Google ad adapters (`MobwithGoogleAdapter`, `MobwithGoogleAdapterNextGen`) to support the Google SDK NextGen.
+  - To serve Google ads, you must add the adapter that matches the Google ad SDK you use. For details, see the [Migration Guide](/Android/migration-guide.md).
+- When using NextGen, an exclude setting for the Google ad artifacts is required.
+
+### 1.0.126 <span class="release-date">2026-12-10</span> <!-- {docsify-ignore} -->
 
 - Improved the parallel call logic for script ads.
 - Updated the advertising ID (ADID) logic.

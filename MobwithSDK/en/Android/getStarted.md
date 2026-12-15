@@ -6,7 +6,7 @@ This page describes the supported environment, latest version, and integration s
 
 | Item | Requirement |
 |---|---|
-| Minimum SDK Version | Android 23 |
+| Minimum SDK Version | Android 24 |
 | Compile SDK Version | Android 34 |
 | Build Tool | Android Studio |
 | AndroidX | Recommended |
@@ -15,7 +15,7 @@ This page describes the supported environment, latest version, and integration s
 
 | Latest Version | How to Install |
 |---|---|
-| 1.0.126 | [SDK Installation](/Android/installation.md) |
+| 1.1.1 | [SDK Installation](/Android/installation.md) |
 
 For the change history of each version, please refer to [History](/Android/history.md).
 

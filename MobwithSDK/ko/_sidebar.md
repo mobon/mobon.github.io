@@ -22,6 +22,7 @@
     - [Splash AD](Android/splashAd.md)
     - [HybridBannerBridge](Android/hybridBannerBridge.md)
     - [EndingBanner AD](Android/endingBannerAd.md)
+  - [Migration Guide](Android/migration-guide.md)
   - [History](Android/history.md)
   
 

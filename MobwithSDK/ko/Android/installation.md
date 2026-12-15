@@ -49,7 +49,21 @@ allprojects {
 
 #### <span class="step-label">STEP 2</span>의존성 추가
 
-app 단위 `build.gradle`에 `com.google.android.gms:play-services-ads-identifier`와 최신 버전의 MobWith SDK를 추가합니다.
+app 단위 `build.gradle`에 `com.google.android.gms:play-services-ads-identifier`와 최신 버전의 MobWith SDK를 추가합니다. 사용하는 SDK 버전에 따라 설정이 다릅니다.
+
+##### SDK 1.1.1 이상
+
+```groovy
+dependencies {
+    implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
+    implementation 'io.github.mobon:mobwithSDK:1.1.1'
+    implementation 'com.github.Dimezis:BlurView:version-3.2.0'
+}
+```
+
+?> SDK 1.1.1부터 구글 광고 연동이 별도 Adapter로 분리되었습니다. 구글 광고를 송출하려면 아래 STEP 3에서 Adapter와 구글 광고 SDK를 추가해 주세요.
+
+##### SDK 1.0.126 이하
 
 ```groovy
 dependencies {
@@ -59,6 +73,49 @@ dependencies {
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```
+
+#### <span class="step-label">STEP 3</span>구글 광고 Adapter 추가 (SDK 1.1.1 이상)
+
+SDK 1.1.1부터 Google 광고 SDK의 NextGen 대응을 위해 구글 광고 Adapter가 분리되었습니다.<br>
+앱에서 사용하는 구글 광고 SDK 버전에 맞는 Adapter 하나와 구글 광고 SDK를 app 단위 `build.gradle`에 추가합니다.
+
+!> Adapter는 **둘 중 하나만** 추가해야 합니다. Adapter를 추가하지 않으면 구글 광고는 송출되지 않습니다.
+
+<!-- tabs:start -->
+
+#### **기존 구글 SDK**
+
+```groovy
+implementation 'io.github.mobon:mobwithGoogleAdapter:1.0.1'
+implementation 'com.google.android.gms:play-services-ads:25.4.0'
+```
+
+#### **NextGen**
+
+```groovy
+implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.0.1'
+implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0'
+```
+
+<!-- tabs:end -->
+
+##### NextGen 사용 시 추가 설정
+
+NextGen(`ads-mobile-sdk`)은 `com.google.android.gms.ads.*` 클래스를 자체적으로 포함하고 있어, 기존 구글 광고 아티팩트(`play-services-ads` 등)가 함께 포함되면 Duplicate class 오류로 빌드가 실패합니다.<br>
+`com.google.ads.mediation:*` 미디에이션 Adapter들이 `play-services-ads`를 전이 의존성으로 가져오므로, app 단위 `build.gradle`에 아래 코드를 추가해 제외합니다.
+
+```groovy
+configurations.configureEach {
+    exclude group: 'com.google.android.gms', module: 'play-services-ads'
+    exclude group: 'com.google.android.gms', module: 'play-services-ads-api'
+    exclude group: 'com.google.android.gms', module: 'play-services-ads-lite'
+}
+```
+
+!> `play-services-ads-identifier`는 광고 ID(ADID)에 사용하는 별개의 아티팩트이므로 **제외하면 안 됩니다.**<br>
+기존 구글 SDK(`MobwithGoogleAdapter`)로 되돌릴 때는 이 코드를 반드시 삭제(또는 주석 처리)해 주세요.
+
+?> 이전 버전에서 업데이트하는 경우 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
 
 ## 권한 설정
 
@@ -393,6 +450,8 @@ ADMANAGER 광고 송출을 위한 Manifest 속성 추가가 필요합니다.
 implementation("com.google.android.gms:play-services-ads:25.4.0")
 ```
 
+!> SDK 1.1.1 이상에서는 위 의존성 대신 [Gradle 설정](/Android/installation?id=gradle-설정)의 STEP 3에서 구글 광고 Adapter와 구글 광고 SDK를 추가해야 합니다. 자세한 내용은 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
+
 ### Admob Mediation SDK 추가
 
 Admob Mediation 광고를 송출하려면 [Admob SDK](https://developers.google.com/admob/android/choose-networks?hl=ko) 가이드를 참고해 주세요.
@@ -404,6 +463,8 @@ Admob SDK를 `build.gradle`에 implementation 해야 합니다. (`com.google.and
 ```groovy
 implementation("com.google.android.gms:play-services-ads:25.4.0")
 ```
+
+!> SDK 1.1.1 이상에서는 위 의존성 대신 [Gradle 설정](/Android/installation?id=gradle-설정)의 STEP 3에서 구글 광고 Adapter와 구글 광고 SDK를 추가해야 합니다. 자세한 내용은 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
 
 ##### Manifest 설정
 

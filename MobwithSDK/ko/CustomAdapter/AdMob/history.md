@@ -2,6 +2,15 @@
 
 AdMob Adapter SDK의 버전별 변경 이력입니다.
 
-### 1.0.0 <span class="release-date">2026-04-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.0.2 <span class="release-date">2026-12-15</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Android : 구글 광고 SDK NextGen 대응
+- Android : 필요한 MobWith SDK 최소 버전을 1.1.1로 상향
+
+### 1.0.1 <span class="release-date"></span> <!-- {docsify-ignore} -->
+
+- Android : 필요한 MobWith SDK 최소 버전을 1.0.125로 상향
+
+### 1.0.0 <span class="release-date">2026-04-21</span> <!-- {docsify-ignore} -->
 
 - 최초 배포
