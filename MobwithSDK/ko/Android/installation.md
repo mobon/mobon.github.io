@@ -31,6 +31,8 @@ allprojects {
 }
 ```
 
+?> SDK 1.1.1 이상도 SDK 1.0.112 이상과 동일하게 위 저장소를 설정해야 합니다.
+
 ##### SDK 1.0.110 이하
 
 `mavenCentral()`과 jitpack 저장소를 추가합니다.
@@ -155,6 +157,8 @@ dependencies {
 ## 미디에이션 SDK 추가
 
 미디에이션을 통해 다른 광고 네트워크의 광고를 송출하는 경우, 사용하는 네트워크의 SDK를 아래를 참고하여 추가합니다.
+
+?> 향후 외부 미디에이션 SDK의 Adapter도 구글 광고 Adapter(SDK 1.1.1 이상)처럼 별도 라이브러리로 분리될 예정입니다. 분리된 버전이 배포되면 History와 Migration Guide에서 안내합니다.
 
 ### ADFIT SDK 추가
 

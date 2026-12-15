@@ -29,6 +29,8 @@ allprojects {
 }
 ```
 
+?> SDK 1.1.1 or later requires the same repository configuration as SDK 1.0.112 or later above.
+
 ##### SDK 1.0.110 or earlier
 
 Add `mavenCentral()` and the jitpack repository.
@@ -151,6 +153,8 @@ dependencies {
 ## Adding Mediation SDKs
 
 If you serve ads from other ad networks through mediation, add the SDKs of the networks you use by referring to the following.
+
+?> In the future, the adapters for external mediation SDKs will also be separated into their own libraries, like the Google ad adapter (SDK 1.1.1 or later). Once a separated version is released, it will be announced in the History and the Migration Guide.
 
 ### Adding the ADFIT SDK
 
