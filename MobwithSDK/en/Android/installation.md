@@ -61,13 +61,13 @@ dependencies {
 
 ?> Starting with SDK 1.1.1, the Google ad integration has been separated into its own adapter. To serve Google ads, add the adapter and the Google ad SDK in STEP 3 below.
 
-##### SDK 1.0.126 or earlier
+##### SDK 1.0.127 or earlier
 
 ```groovy
 dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
     implementation 'com.google.android.gms:play-services-ads:25.4.0'
-    implementation 'io.github.mobon:mobwithSDK:1.0.126'
+    implementation 'io.github.mobon:mobwithSDK:1.0.127'
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```

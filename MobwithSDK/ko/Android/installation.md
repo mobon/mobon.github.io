@@ -65,13 +65,13 @@ dependencies {
 
 ?> SDK 1.1.1부터 구글 광고 연동이 별도 Adapter로 분리되었습니다. 구글 광고를 송출하려면 아래 STEP 3에서 Adapter와 구글 광고 SDK를 추가해 주세요.
 
-##### SDK 1.0.126 이하
+##### SDK 1.0.127 이하
 
 ```groovy
 dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
     implementation 'com.google.android.gms:play-services-ads:25.4.0'
-    implementation 'io.github.mobon:mobwithSDK:1.0.126'
+    implementation 'io.github.mobon:mobwithSDK:1.0.127'
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```
