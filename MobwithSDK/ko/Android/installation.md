@@ -3,13 +3,13 @@
 MobWith SDK를 Android 앱 프로젝트에 설치하는 방법을 안내합니다.<br>
 Gradle 설정과 권한 설정을 적용한 뒤, 협의된 미디에이션 SDK가 있다면 함께 추가합니다.
 
-?> 이 문서는 SDK 1.1.x 기준입니다. SDK 1.0.x를 사용하는 경우 [SDK Installation (1.0.x)](/Android/installation_1_0.md)를 참고 바랍니다.
-
 ## Gradle 설정
 
 #### <span class="step-label">STEP 1</span>저장소 추가
 
-project 단위 `build.gradle`에 저장소를 추가합니다.
+project 단위 `build.gradle`에 저장소를 추가합니다. 사용하는 SDK 버전에 따라 설정이 다릅니다.
+
+##### SDK 1.0.112 이상
 
 `allprojects`의 `repositories`에 jitpack과 MobWith maven 저장소를 모두 추가합니다. MobWith maven 저장소에서는 `io.github.mobon` 그룹만 가져오도록 `includeGroup`을 지정합니다.
 
@@ -31,9 +31,29 @@ allprojects {
 }
 ```
 
+?> SDK 1.1.1 이상도 SDK 1.0.112 이상과 동일하게 위 저장소를 설정해야 합니다.
+
+##### SDK 1.0.110 이하
+
+`mavenCentral()`과 jitpack 저장소를 추가합니다.
+
+!> **jitpack 저장소는 필수로 설정해야 합니다.**
+
+```groovy
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
 #### <span class="step-label">STEP 2</span>의존성 추가
 
-app 단위 `build.gradle`에 `com.google.android.gms:play-services-ads-identifier`와 최신 버전의 MobWith SDK를 추가합니다.
+app 단위 `build.gradle`에 `com.google.android.gms:play-services-ads-identifier`와 최신 버전의 MobWith SDK를 추가합니다. 사용하는 SDK 버전에 따라 설정이 다릅니다.
+
+##### SDK 1.1.1 이상
 
 ```groovy
 dependencies {
@@ -45,7 +65,18 @@ dependencies {
 
 ?> SDK 1.1.1부터 구글 광고 연동이 별도 Adapter로 분리되었습니다. 구글 광고를 송출하려면 아래 STEP 3에서 Adapter와 구글 광고 SDK를 추가해 주세요.
 
-#### <span class="step-label">STEP 3</span>구글 광고 Adapter 추가
+##### SDK 1.0.126 이하
+
+```groovy
+dependencies {
+    implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
+    implementation 'com.google.android.gms:play-services-ads:25.4.0'
+    implementation 'io.github.mobon:mobwithSDK:1.0.126'
+    implementation 'com.github.Dimezis:BlurView:version-3.2.0'
+}
+```
+
+#### <span class="step-label">STEP 3</span>구글 광고 Adapter 추가 (SDK 1.1.1 이상)
 
 SDK 1.1.1부터 Google 광고 SDK의 NextGen 대응을 위해 구글 광고 Adapter가 분리되었습니다.<br>
 앱에서 사용하는 구글 광고 SDK 버전에 맞는 Adapter 하나와 구글 광고 SDK를 app 단위 `build.gradle`에 추가합니다.
@@ -419,7 +450,11 @@ ADMANAGER 광고 송출을 위한 Manifest 속성 추가가 필요합니다.
 
 ##### build.gradle 설정
 
-구글 광고 Adapter와 구글 광고 SDK는 [Gradle 설정](/Android/installation?id=gradle-설정)의 STEP 3에서 추가합니다. 자세한 내용은 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
+```groovy
+implementation("com.google.android.gms:play-services-ads:25.4.0")
+```
+
+!> SDK 1.1.1 이상에서는 위 의존성 대신 [Gradle 설정](/Android/installation?id=gradle-설정)의 STEP 3에서 구글 광고 Adapter와 구글 광고 SDK를 추가해야 합니다. 자세한 내용은 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
 
 ### Admob Mediation SDK 추가
 
@@ -427,7 +462,13 @@ Admob Mediation 광고를 송출하려면 [Admob SDK](https://developers.google.
 
 ##### build.gradle 설정
 
-구글 광고 SDK는 [Gradle 설정](/Android/installation?id=gradle-설정)의 STEP 3에서 추가합니다. (기존 구글 SDK 기준 `com.google.android.gms:play-services-ads:25.4.0` 버전에 최적화되어 있습니다.) 자세한 내용은 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
+Admob SDK를 `build.gradle`에 implementation 해야 합니다. (`com.google.android.gms:play-services-ads:25.4.0` 버전에 최적화되어 있습니다.)
+
+```groovy
+implementation("com.google.android.gms:play-services-ads:25.4.0")
+```
+
+!> SDK 1.1.1 이상에서는 위 의존성 대신 [Gradle 설정](/Android/installation?id=gradle-설정)의 STEP 3에서 구글 광고 Adapter와 구글 광고 SDK를 추가해야 합니다. 자세한 내용은 [Migration Guide](/Android/migration-guide.md)를 참고 바랍니다.
 
 ##### Manifest 설정
 

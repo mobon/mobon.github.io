@@ -13,14 +13,13 @@ MobWith SDK를 Android 앱에 연동하기 위한 지원 환경, 최신 버전, 
 
 ## 최신 버전
 
-| 구분 | 최신 버전 | 설치 방법 |
-|---|---|---|
-| 1.1.x | 1.1.1 | [SDK Installation](/Android/installation.md) |
-| 1.0.x | 1.0.127 | [SDK Installation (1.0.x)](/Android/installation_1_0.md) |
+| 최신 버전 | 설치 방법 |
+|---|---|
+| 1.1.1 | [SDK Installation](/Android/installation.md) |
 
-!> SDK 1.1.1부터 구글 광고 Adapter가 분리되었습니다. 1.0.x에서 1.1.x로 업데이트하는 경우 [Migration Guide](/Android/migration-guide.md)를 확인해 주세요.
+!> SDK 1.1.1부터 구글 광고 Adapter가 분리되어 Migration Guide를 참고해야 합니다. 이전 버전에서 업데이트하는 경우 [Migration Guide](/Android/migration-guide.md)를 확인해 주세요.
 
-버전별 변경 내역은 [History (1.1.x)](/Android/history.md), [History (1.0.x)](/Android/history_1_0.md)를 참고 바랍니다.
+버전별 변경 내역은 [History](/Android/history.md)를 참고 바랍니다.
 
 ## 지면번호 / App Key
 
@@ -37,4 +36,4 @@ MobWith SDK를 Android 앱에 연동하기 위한 지원 환경, 최신 버전, 
 
 ---
 
-**다음 단계** : [SDK Installation](/Android/installation.md)에서 SDK를 설치합니다. (1.0.x는 [SDK Installation (1.0.x)](/Android/installation_1_0.md))
+**다음 단계** : [SDK Installation](/Android/installation.md)에서 SDK를 설치합니다.

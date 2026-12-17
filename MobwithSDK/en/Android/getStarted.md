@@ -13,14 +13,13 @@ This page describes the supported environment, latest version, and integration s
 
 ## Latest Version
 
-| Series | Latest Version | How to Install |
-|---|---|---|
-| 1.1.x | 1.1.1 | [SDK Installation](/Android/installation.md) |
-| 1.0.x | 1.0.127 | [SDK Installation (1.0.x)](/Android/installation_1_0.md) |
+| Latest Version | How to Install |
+|---|---|
+| 1.1.1 | [SDK Installation](/Android/installation.md) |
 
-!> Starting with SDK 1.1.1, the Google ad adapter has been separated. If you are updating from 1.0.x to 1.1.x, check the [Migration Guide](/Android/migration-guide.md).
+!> Starting with SDK 1.1.1, the Google ad adapter has been separated, so you need to refer to the Migration Guide. If you are updating from an earlier version, check the [Migration Guide](/Android/migration-guide.md).
 
-For the change history of each version, please refer to [History (1.1.x)](/Android/history.md) and [History (1.0.x)](/Android/history_1_0.md).
+For the change history of each version, please refer to [History](/Android/history.md).
 
 ## Placement Number(Unit ID) / App Key
 
@@ -37,4 +36,4 @@ For the App Key and placement numbers required to use external mediation SDKs, p
 
 ---
 
-**Next Step** : Install the SDK in [SDK Installation](/Android/installation.md). (For 1.0.x, see [SDK Installation (1.0.x)](/Android/installation_1_0.md).)
+**Next Step** : Install the SDK in [SDK Installation](/Android/installation.md).
