@@ -3,13 +3,13 @@
 This page describes how to install the MobWith SDK in your Android app project.<br>
 Apply the Gradle configuration and permissions, then add any mediation SDKs that have been agreed upon.
 
+?> This page is for SDK 1.1.x. If you use SDK 1.0.x, refer to [SDK Installation (1.0.x)](/Android/installation_1_0.md).
+
 ## Gradle Configuration
 
 #### <span class="step-label">STEP 1</span>Add repositories
 
-Add the repositories to your project-level `build.gradle`. The configuration differs depending on the SDK version you use.
-
-##### SDK 1.0.112 or later
+Add the repositories to your project-level `build.gradle`.
 
 Add the MobWith maven repository to both `buildscript` and `allprojects`. Specify `includeGroup` so that only the `io.github.mobon` group is fetched from this repository.
 
@@ -29,27 +29,9 @@ allprojects {
 }
 ```
 
-?> SDK 1.1.1 or later requires the same repository configuration as SDK 1.0.112 or later above.
-
-##### SDK 1.0.110 or earlier
-
-Add `mavenCentral()` and the jitpack repository.
-
-```groovy
-allprojects {
-    repositories {
-        google()
-        mavenCentral()
-        maven { url 'https://jitpack.io' }
-    }
-}
-```
-
 #### <span class="step-label">STEP 2</span>Add dependencies
 
-Add `com.google.android.gms:play-services-ads-identifier` and the latest version of the MobWith SDK to your app-level `build.gradle`. The configuration differs depending on the SDK version you use.
-
-##### SDK 1.1.1 or later
+Add `com.google.android.gms:play-services-ads-identifier` and the latest version of the MobWith SDK to your app-level `build.gradle`.
 
 ```groovy
 dependencies {
@@ -61,18 +43,7 @@ dependencies {
 
 ?> Starting with SDK 1.1.1, the Google ad integration has been separated into its own adapter. To serve Google ads, add the adapter and the Google ad SDK in STEP 3 below.
 
-##### SDK 1.0.126 or earlier
-
-```groovy
-dependencies {
-    implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
-    implementation 'com.google.android.gms:play-services-ads:25.4.0'
-    implementation 'io.github.mobon:mobwithSDK:1.0.126'
-    implementation 'com.github.Dimezis:BlurView:version-3.2.0'
-}
-```
-
-#### <span class="step-label">STEP 3</span>Add the Google ad adapter (SDK 1.1.1 or later)
+#### <span class="step-label">STEP 3</span>Add the Google ad adapter
 
 Starting with SDK 1.1.1, the Google ad adapter has been separated to support the Google SDK NextGen.<br>
 Add one adapter that matches the Google ad SDK version used in your app, together with the Google ad SDK, to your app-level `build.gradle`.
@@ -446,11 +417,7 @@ You need to add Manifest attributes to serve ADMANAGER ads.
 
 ##### build.gradle configuration
 
-```groovy
-    implementation("com.google.android.gms:play-services-ads:25.4.0")
-```
-
-!> With SDK 1.1.1 or later, add the Google ad adapter and the Google ad SDK in STEP 3 of the [Gradle Configuration](/Android/installation?id=gradle-configuration) instead of the dependency above. For details, refer to the [Migration Guide](/Android/migration-guide.md).
+Add the Google ad adapter and the Google ad SDK in STEP 3 of the [Gradle Configuration](/Android/installation?id=gradle-configuration). For details, refer to the [Migration Guide](/Android/migration-guide.md).
 
 ### Adding the Admob Mediation SDK
 
@@ -458,13 +425,7 @@ To serve Admob Mediation ads, refer to the [Admob SDK](https://developers.google
 
 ##### build.gradle configuration
 
-You must implement the Admob SDK in `build.gradle`. (Optimized for `com.google.android.gms:play-services-ads:25.4.0`.)
-
-```groovy
-    implementation("com.google.android.gms:play-services-ads:25.4.0")
-```
-
-!> With SDK 1.1.1 or later, add the Google ad adapter and the Google ad SDK in STEP 3 of the [Gradle Configuration](/Android/installation?id=gradle-configuration) instead of the dependency above. For details, refer to the [Migration Guide](/Android/migration-guide.md).
+Add the Google ad SDK in STEP 3 of the [Gradle Configuration](/Android/installation?id=gradle-configuration). (Optimized for `com.google.android.gms:play-services-ads:25.4.0` with the existing Google SDK.) For details, refer to the [Migration Guide](/Android/migration-guide.md).
 
 ##### Manifest configuration
 

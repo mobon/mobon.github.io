@@ -3,7 +3,8 @@
 
 - Android
   - [Getting Started](Android/getStarted.md)
-  - [SDK Installation](Android/installation.md)
+  - [SDK Installation (1.1.x)](Android/installation.md)
+  - [SDK Installation (1.0.x)](Android/installation_1_0.md)
   - [Ad formats](Android/usage.md)
     - [Banner AD](Android/bannerAd.md)
     - [BannerWithArticle AD](Android/bannerWithArticleAd.md)
@@ -23,7 +24,8 @@
     - [HybridBannerBridge](Android/hybridBannerBridge.md)
     - [EndingBanner AD](Android/endingBannerAd.md)
   - [Migration Guide](Android/migration-guide.md)
-  - [History](Android/history.md)
+  - [History (1.1.x)](Android/history.md)
+  - [History (1.0.x)](Android/history_1_0.md)
   
 
 - iOS
