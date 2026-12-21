@@ -22,7 +22,7 @@ Android는 AppLovin MAX Adapter, AppLovin MAX SDK, MobWith SDK를 함께 추가�
 
 | 플랫폼 | Adapter 버전 | 최소 MobWith SDK 버전 |
 |---|---|---|
-| Android | 1.1.2 | 1.0.111 |
+| Android | 1.1.3 | 1.0.111 |
 | iOS | 1.1.0 | 1.3.34 |
 
 !> AppLovin MAX Adapter Android 1.1.1 / iOS 1.1.0부터 **필요한 MobWith SDK 최소 버전이 올라갔습니다.**<br>

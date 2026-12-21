@@ -54,7 +54,7 @@ Add `com.google.android.gms:play-services-ads-identifier` and the latest version
 ```groovy
 dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
-    implementation 'io.github.mobon:mobwithSDK:1.1.2'
+    implementation 'io.github.mobon:mobwithSDK:1.1.3'
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```

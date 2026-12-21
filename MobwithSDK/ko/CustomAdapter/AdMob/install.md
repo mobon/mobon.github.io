@@ -47,7 +47,7 @@ implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0
 implementation("com.google.android.gms:play-services-ads-identifier:17.0.0")
 
 // MobWith SDK (최소 1.1.1)
-implementation("io.github.mobon:mobwithSDK:1.1.2")
+implementation("io.github.mobon:mobwithSDK:1.1.3")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
 
