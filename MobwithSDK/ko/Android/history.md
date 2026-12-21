@@ -2,7 +2,11 @@
 
 Android SDK의 버전별 변경 이력입니다.
 
-### 1.1.2 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.3 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- 광고 ID(ADID)를 가져올 수 없는 경우 임의 값을 생성하지 않고 공백으로 처리하도록 수정
+
+### 1.1.2 <span class="release-date">2026-12-21</span> <!-- {docsify-ignore} -->
 
 - Moloco 인앱 비딩 지원 (`MobwithMolocoAdapter` 추가, `MobwithSDK.setMolocoAppKey()` 추가)
   - Moloco 광고를 송출하려면 Moloco Adapter와 Moloco SDK를 추가해야 합니다. 자세한 내용은 [SDK Installation](/Android/installation?id=moloco-추가)을 참고 바랍니다.

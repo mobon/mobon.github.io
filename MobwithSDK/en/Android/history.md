@@ -2,7 +2,11 @@
 
 This page lists the version history of the Android SDK.
 
-### 1.1.2 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.3 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Changed the handling so that when the advertising ID (ADID) cannot be obtained, an empty value is used instead of a generated random value.
+
+### 1.1.2 <span class="release-date">2026-12-21</span> <!-- {docsify-ignore} -->
 
 - Added Moloco in-app bidding support (added `MobwithMolocoAdapter` and `MobwithSDK.setMolocoAppKey()`).
   - To serve Moloco ads, you must add the Moloco adapter and the Moloco SDK. For details, see [SDK Installation](/Android/installation?id=adding-moloco).

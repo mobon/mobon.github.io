@@ -484,16 +484,18 @@ implementation("com.google.android.gms:play-services-ads:25.4.0")
 
 ### Moloco 추가
 
-Moloco 인앱 비딩을 사용하려면 Moloco Adapter와 Moloco SDK를 추가하고 AppKey를 설정해야 합니다. (SDK 1.1.2 이상)
+Moloco 인앱 비딩을 사용하려면 Moloco Adapter와 Moloco SDK를 추가하고 AppKey를 설정해야 합니다. (SDK 1.1.3 이상)
 
 ##### build.gradle 설정
 
 ```groovy
-implementation 'io.github.mobon:mobwithMolocoAdapter:4.15.0.1'
+implementation 'io.github.mobon:mobwithMolocoAdapter:4.15.0.2'
 implementation 'com.moloco.sdk:moloco-sdk:4.15.0'
 ```
 
 ?> Moloco Adapter는 Moloco SDK 4.15.0 기준으로 제공됩니다. Moloco SDK는 minSdkVersion 23 이상을 요구합니다.
+
+!> Moloco Adapter `4.15.0.2`는 MobWith SDK **1.1.3** 이상을 사용해야 합니다.
 
 ##### AppKey 설정
 
