@@ -6,7 +6,7 @@ SPM, CocoaPods, 수동 설치 중 한 가지 방식을 선택하여 설치합니
 <div class="info-card-grid">
   <div class="info-card">
     <div class="info-card-head"><p class="info-card-name">SPM</p><span class="info-card-version">권장</span></div>
-    <dl class="info-card-meta"><dt>기본 프레임워크</dt><dd>지원</dd><dt>미디에이션 Adapter</dt><dd>AdFit 지원<br>그 외 Adapter 순차 추가 예정</dd></dl>
+    <dl class="info-card-meta"><dt>기본 프레임워크</dt><dd>지원</dd><dt>미디에이션 Adapter</dt><dd>AdFit, Moloco 지원<br>그 외 Adapter 순차 추가 예정</dd></dl>
     <div class="info-card-links"><a class="info-card-main" href="#/iOS/installation_base?id=spm을-이용하여-설치">SPM 설치 방법</a></div>
   </div>
   <div class="info-card">
@@ -23,7 +23,7 @@ SPM, CocoaPods, 수동 설치 중 한 가지 방식을 선택하여 설치합니
 
 ## SPM을 이용하여 설치
 
-Swift Package Manager(SPM)로 기본 프레임워크와 일부 미디에이션 Adapter(AdFit)를 설치할 수 있습니다.
+Swift Package Manager(SPM)로 기본 프레임워크와 일부 미디에이션 Adapter(AdFit, Moloco)를 설치할 수 있습니다.
 
 ?> 나머지 Adapter는 SPM으로 순차 추가할 예정입니다. 아직 SPM으로 제공되지 않는 Adapter가 필요하다면 SPM 지원을 기다리거나, 당분간 [CocoaPods](/iOS/installation_base?id=cocoapods를-이용하여-설치)로 SDK와 Adapter를 설치해 주세요. 빠르게 지원이 필요한 경우 별도로 문의 바랍니다.<br>
 지원 현황은 [Adapter Compatibility](/iOS/adapter_compatibility.md)를 참고 바랍니다.
@@ -54,6 +54,9 @@ Targets > Frameworks, Libraries, and Embedded Content에 MobWithADSDK 프레임�
 ```text
 # MobWithAdFitAdapter (1.0.0 이상)
 https://github.com/mobon/MobWithAdFitAdapter_iOS
+
+# MobWithMolocoAdapter (4.13.1 이상, MobWith SDK 1.4.0 이상)
+https://github.com/mobon/MobWithMolocoAdapter_iOS
 ```
 
 Adapter 버전별로 호환되는 MobWith SDK와 미디에이션 대상 SDK 버전은 [Adapter Compatibility](/iOS/adapter_compatibility.md)를 참고 바랍니다.
@@ -81,7 +84,7 @@ Adapter 버전별로 호환되는 MobWith SDK와 미디에이션 대상 SDK 버�
 #### <span class="step-label">STEP 1</span>MobWithAdSDK 설치
 
 프로젝트의 `Podfile`에 `MobWithAdSDK`를 추가한 뒤 `pod install`을 실행합니다.<br>
-아래는 1.3.41 버전을 지정해서 SDK를 설치하는 예시입니다.
+아래는 1.4.0 버전을 지정해서 SDK를 설치하는 예시입니다.
 
 ```ruby
 # CocoaPods 소스 지정 (순서에 따라 정상적으로 가져오지 못할 수 있으니 주의 바랍니다)
@@ -93,7 +96,7 @@ source 'https://cdn.cocoapods.org/'
 source 'https://github.com/mobon/MobwithAdSpecs.git'
 
 # MobWithAdSDK 추가
-pod 'MobWithAdSDK', '1.3.41'
+pod 'MobWithAdSDK', '1.4.0'
 ```
 
 #### <span class="step-label">STEP 2</span>미디에이션을 위한 Adapter SDK 추가
@@ -200,7 +203,7 @@ SDK를 수동으로 설치하는 경우 아래 항목을 모두 적용해 주셔
 
 | 구분 | 다운로드 방법 |
 |---|---|
-| AdFit 1.0.0 이상 | 다운로드 페이지의 Releases에서 사용할 버전의 `[Adapter 이름].xcframework.zip` 파일(예: `MobWithAdFitAdapter.xcframework.zip`)을 다운로드한 뒤, 압축을 풀어 나오는 `.xcframework`를 사용합니다. |
+| AdFit 1.0.0 이상, Moloco | 다운로드 페이지의 Releases에서 사용할 버전의 `[Adapter 이름].xcframework.zip` 파일(예: `MobWithAdFitAdapter.xcframework.zip`)을 다운로드한 뒤, 압축을 풀어 나오는 `.xcframework`를 사용합니다. |
 | 그 외 Adapter | 다운로드 페이지의 브랜치 선택 창에서 Tags 탭으로 버전을 선택한 뒤 `.xcframework`를 다운로드합니다. |
 
 ?> 앞으로 배포되는 프레임워크(기본 프레임워크 포함)는 모두 Releases에 버전별 `[프레임워크 이름].xcframework.zip` 파일로 제공됩니다.
@@ -209,6 +212,7 @@ SDK를 수동으로 설치하는 경우 아래 항목을 모두 적용해 주셔
 |---|---|---|
 | LevelPlay | [MobWithLevelPlayAdapter_iOS](https://github.com/mobon/MobWithLevelPlayAdapter_iOS) | [LevelPlay SDK](https://docs.unity.com/en-us/grow/levelplay/sdk/ios) |
 | AdFit | [MobWithAdFitAdapter_iOS](https://github.com/mobon/MobWithAdFitAdapter_iOS) | [AdFit SDK](https://adfit.github.io/adfit-ios-sdk/documentation/adfitsdk/) |
+| Moloco | [MobWithMolocoAdapter_iOS](https://github.com/mobon/MobWithMolocoAdapter_iOS) | [Moloco SDK](https://github.com/moloco/moloco-sdk-ios-spm) |
 | Cauly | [MobWithCaulyAdapter_iOS](https://github.com/mobon/MobWithCaulyAdapter_iOS) | [Cauly SDK](https://cauly.gitbook.io/cauly/ios/import-sdk) |
 | AdMob | [MobWithAdMobAdapter_iOS](https://github.com/mobon/MobWithAdMobAdapter_iOS) | [AdMob SDK](https://developers.google.com/admob/ios/quick-start?hl=ko) |
 | ADOP BidMad | [MobWithBidMadAdapter_iOS](https://github.com/mobon/MobWithBidMadAdapter_iOS) | [BidMad SDK](https://github.com/bidmad/Bidmad-iOS?tab=readme-ov-file#bidmadsdk-installation-guide) |
@@ -216,7 +220,7 @@ SDK를 수동으로 설치하는 경우 아래 항목을 모두 적용해 주셔
 | Pangle | [MobWithPangleAdapter_iOS](https://github.com/mobon/MobWithPangleAdapter_iOS) | [Pangle SDK](https://www.pangleglobal.com/integration/integrate-pangle-sdk-for-ios) |
 | InMobi | [MobWithInMobiAdapter_iOS](https://github.com/mobon/MobWithInMobiAdapter_iOS) | [InMobi SDK](https://support.inmobi.com/monetize/sdk-documentation/ios-guidelines/overview-ios-guidelines#option-1--integration-via-cocoapods) |
 
-?> Cauly와 AdFit(3.21.24.1.3.34 이하)은 Adapter 다운로드 페이지에서 각 버전에 맞는 SDK도 함께 다운로드할 수 있습니다. AdFit 1.0.0 이상은 SDK 설치 가이드를 참고하여 AdFit SDK를 설치해 주세요.
+?> Cauly와 AdFit(3.21.24.1.3.34 이하)은 Adapter 다운로드 페이지에서 각 버전에 맞는 SDK도 함께 다운로드할 수 있습니다. AdFit 1.0.0 이상과 Moloco는 SDK 설치 가이드를 참고하여 각 SDK를 설치해 주세요.
 
 ---
 

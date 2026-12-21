@@ -51,6 +51,9 @@ MobWithADSDK.standard.setInMobiAccountId(accountId: "{전달받은 InMobi Accoun
 // AdPopcorn Adapter SDK (for NAM) 초기화
 MobWithADSDK.standard.setAdPopcornAppKey("{전달받은 AdPopcorn AppKey}")
 
+// Moloco Adapter SDK 초기화 (SDK 1.4.0 이상)
+MobWithADSDK.standard.setMolocoAppKey("{전달받은 Moloco AppKey}")
+
 // 앱스토어 등록 시 발급된 App ID 입력, Cauly Adapter SDK 사용 시 필수로 적용하셔야 합니다.
 MobWithADSDK.standard.appId = "{App Store App ID}"
 ```
