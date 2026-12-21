@@ -16,7 +16,7 @@ This page describes the supported environment, latest version, and integration s
 | Latest Version | How to Install |
 |---|---|
 | 1.0.127 | [SDK Installation](/Android/installation.md) |
-| 1.1.1 | [SDK Installation](/Android/installation.md) |
+| 1.1.2 | [SDK Installation](/Android/installation.md) |
 
 !> Starting with SDK 1.1.1, the Google ad adapter has been separated, so you need to refer to the Migration Guide. If you are updating from an earlier version, check the [Migration Guide](/Android/migration-guide.md).
 

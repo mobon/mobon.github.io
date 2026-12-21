@@ -2,7 +2,15 @@
 
 Android SDK의 버전별 변경 이력입니다.
 
-### 1.0.127 <span class="release-date">2026-12-17</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.2 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Moloco 인앱 비딩 지원 (`MobwithMolocoAdapter` 추가, `MobwithSDK.setMolocoAppKey()` 추가)
+  - Moloco 광고를 송출하려면 Moloco Adapter와 Moloco SDK를 추가해야 합니다. 자세한 내용은 [SDK Installation](/Android/installation?id=moloco-추가)을 참고 바랍니다.
+- `MobwithRewardVideoDialog`에 `getRewardTrigger()` 추가
+- 전면 광고(`InterstitialAdActivity`)와 리워드 광고(`RewardVideoAdActivity`) 화면의 세로 고정 방식을 Manifest 설정에서 코드로 변경 (Android 8.0(API 26)에서는 고정하지 않음)
+- `null` 또는 빈 값 전달, 외부 광고 SDK 미포함 등으로 앱이 종료될 수 있던 문제 수정
+
+### 1.0.127 <span class="release-date">2026-12-17</span> <!-- {docsify-ignore} -->
 
 - BannerWithArticle 광고에서 기사 제목 뷰가 생성되기 전에 접근하면 발생하던 NullPointerException 수정
 

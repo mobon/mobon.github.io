@@ -2,7 +2,15 @@
 
 This page lists the version history of the Android SDK.
 
-### 1.0.127 <span class="release-date">2026-12-17</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.2 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Added Moloco in-app bidding support (added `MobwithMolocoAdapter` and `MobwithSDK.setMolocoAppKey()`).
+  - To serve Moloco ads, you must add the Moloco adapter and the Moloco SDK. For details, see [SDK Installation](/Android/installation?id=adding-moloco).
+- Added `getRewardTrigger()` to `MobwithRewardVideoDialog`.
+- Changed how the interstitial (`InterstitialAdActivity`) and reward (`RewardVideoAdActivity`) screens are locked to portrait, from the Manifest setting to code (not locked on Android 8.0 (API 26)).
+- Fixed issues that could cause the app to terminate when `null` or empty values were passed or when an external ad SDK was not included.
+
+### 1.0.127 <span class="release-date">2026-12-17</span> <!-- {docsify-ignore} -->
 
 - Fixed a NullPointerException that occurred in the BannerWithArticle ad when the article title view was accessed before it was created.
 

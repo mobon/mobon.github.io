@@ -22,7 +22,7 @@ Adapter가 추가되지 않으면 구글 광고는 송출되지 않습니다.
 app 단위 `build.gradle`의 MobWith SDK 버전을 1.1.1 이상으로 올립니다.
 
 ```groovy
-implementation 'io.github.mobon:mobwithSDK:1.1.1'
+implementation 'io.github.mobon:mobwithSDK:1.1.2'
 ```
 
 #### <span class="step-label">STEP 2</span>구글 광고 Adapter 추가

@@ -22,7 +22,7 @@ On Android, add the AppLovin MAX Adapter, the AppLovin MAX SDK, and the MobWith 
 
 | Platform | Adapter Version | Minimum MobWith SDK Version |
 |---|---|---|
-| Android | 1.1.1 | 1.0.111 |
+| Android | 1.1.2 | 1.0.111 |
 | iOS | 1.1.0 | 1.3.34 |
 
 !> Starting with AppLovin MAX Adapter Android 1.1.1 / iOS 1.1.0, **the minimum required MobWith SDK version has been raised.**<br>
@@ -36,7 +36,7 @@ Add the following to the `dependencies` block of your app module's `build.gradle
 
 ```kotlin
 // AppLovin MAX Mediation Adapter
-implementation("io.github.mobon:MobwithApplovinMediationAdapter:1.1.1")
+implementation("io.github.mobon:MobwithApplovinMediationAdapter:1.1.2")
 
 // AppLovin MAX SDK
 implementation("com.applovin:applovin-sdk:+@aar")

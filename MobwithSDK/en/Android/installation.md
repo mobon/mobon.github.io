@@ -54,7 +54,7 @@ Add `com.google.android.gms:play-services-ads-identifier` and the latest version
 ```groovy
 dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
-    implementation 'io.github.mobon:mobwithSDK:1.1.1'
+    implementation 'io.github.mobon:mobwithSDK:1.1.2'
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```
@@ -477,6 +477,39 @@ You must implement the Admob SDK in `build.gradle`. (Optimized for `com.google.a
   </application>
   </manifest>
 ```
+
+### Adding Moloco
+
+To use Moloco in-app bidding, add the Moloco adapter and the Moloco SDK, and set the AppKey. (SDK 1.1.2 or later)
+
+##### build.gradle Configuration
+
+```groovy
+implementation 'io.github.mobon:mobwithMolocoAdapter:4.15.0.1'
+implementation 'com.moloco.sdk:moloco-sdk:4.15.0'
+```
+
+?> The Moloco adapter is provided based on Moloco SDK 4.15.0. The Moloco SDK requires minSdkVersion 23 or higher.
+
+##### Set the AppKey
+
+To serve Moloco ads, you must set the AppKey as shown below before loading ads.
+
+```java
+MobwithSDK.getInstance().setMolocoAppKey(this, "provided AppKey");
+```
+
+!> If the Moloco adapter is not included in the app, Moloco is not initialized and Moloco ads are not served.
+
+##### Supported Ad Formats
+
+| Ad format | Supported |
+|---|---|
+| Banner (320x50, 320x100, 300x250) | Supported |
+| Native | Supported |
+| Interstitial | Supported |
+| Reward | Supported |
+| Ending | Not supported |
 
 ---
 
