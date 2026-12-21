@@ -9,7 +9,7 @@ Adapter를 설치하면 호환되는 MobWith SDK와 미디에이션 대상 SDK�
 |---|---|---|
 | [MobWithAdFitAdapter](/iOS/adapter_compatibility?id=mobwithadfitadapter) | AdFit | 1.0.0 |
 | [MobWithMolocoAdapter](/iOS/adapter_compatibility?id=mobwithmolocoadapter) | Moloco | 4.13.1 |
-| MobWithAdMobAdapter | AdMob | 추가 예정 |
+| [MobWithAdMobAdapter](/iOS/adapter_compatibility?id=mobwithadmobadapter) | AdMob | 12.14.1 |
 | MobWithCaulyAdapter | Cauly | 추가 예정 |
 | MobWithDTExchangeAdapter | DT Exchange | 추가 예정 |
 | MobWithInMobiAdapter | InMobi | 추가 예정 |
@@ -79,3 +79,27 @@ CocoaPods Adapter의 [버전 규칙](/iOS/installation_base?id=adapter-버전-�
 | 4.13.1 | 2026-12-21 | 안정화 1.4.0<br>사용 가능 1.4.0 이상 1.5.0 미만 | 안정화 4.13.1<br>사용 가능 4.13.1 이상 4.14.0 미만 | 15.0 |
 
 ?> Moloco Adapter를 사용하려면 앱 초기화 시 `setMolocoAppKey(_:)`로 Moloco AppKey를 설정해야 합니다. [미디에이션 SDK 초기화](/iOS/installation_init?id=코드에서-초기화하는-sdk)를 참고 바랍니다.
+
+## MobWithAdMobAdapter
+
+<div class="info-card">
+  <div class="info-card-head">
+    <p class="info-card-name"><span class="info-card-tag">SPM</span>AdMob 미디에이션 Adapter</p>
+    <span class="info-card-version">최신 12.14.1</span>
+  </div>
+  <dl class="info-card-meta">
+    <dt>SPM Package</dt><dd><code>https://github.com/mobon/MobWithAdMobAdapter_iOS</code></dd>
+    <dt>수동 설치 파일</dt><dd><code>MobWithAdMobAdapter.xcframework.zip</code> (버전별 Releases)</dd>
+  </dl>
+  <div class="info-card-links">
+    <a class="info-card-main" href="https://github.com/mobon/MobWithAdMobAdapter_iOS/releases" target="_blank">Releases에서 다운로드</a>
+    <a href="#/iOS/installation_base?id=spm을-이용하여-설치">SPM 설치 방법</a>
+    <a href="#/iOS/installation_base?id=수동-설치">수동 설치 방법</a>
+  </div>
+</div>
+
+| Adapter 버전 | 배포일 | MobWith SDK | Google Mobile Ads SDK | 최소 iOS |
+|---|---|---|---|---|
+| 12.14.1 | 2026-12-21 | 안정화 1.4.0<br>사용 가능 1.4.0 이상 1.5.0 미만 | 안정화 12.14.0<br>사용 가능 12.14.0 이상 12.15.0 미만 | 15.0 |
+
+?> AdMob Adapter를 사용하려면 앱의 `Info.plist`에 AdMob Application ID를 설정해야 합니다. [Info.plist 설정이 필요한 SDK](/iOS/installation_init?id=infoplist-설정이-필요한-sdk)를 참고 바랍니다.

@@ -9,7 +9,7 @@ When you install an Adapter, compatible versions of the MobWith SDK and the medi
 |---|---|---|
 | [MobWithAdFitAdapter](/iOS/adapter_compatibility?id=mobwithadfitadapter) | AdFit | 1.0.0 |
 | [MobWithMolocoAdapter](/iOS/adapter_compatibility?id=mobwithmolocoadapter) | Moloco | 4.13.1 |
-| MobWithAdMobAdapter | AdMob | Coming soon |
+| [MobWithAdMobAdapter](/iOS/adapter_compatibility?id=mobwithadmobadapter) | AdMob | 12.14.1 |
 | MobWithCaulyAdapter | Cauly | Coming soon |
 | MobWithDTExchangeAdapter | DT Exchange | Coming soon |
 | MobWithInMobiAdapter | InMobi | Coming soon |
@@ -79,3 +79,27 @@ The [version rule](/iOS/installation_base?id=adapter-version-rule) for CocoaPods
 | 4.13.1 | 2026-12-21 | Stable 1.4.0<br>Supported 1.4.0 or higher, below 1.5.0 | Stable 4.13.1<br>Supported 4.13.1 or higher, below 4.14.0 | 15.0 |
 
 ?> To use the Moloco Adapter, set the Moloco AppKey with `setMolocoAppKey(_:)` when initializing the app. See [Mediation SDK Initialization](/iOS/installation_init?id=sdks-initialized-in-code).
+
+## MobWithAdMobAdapter
+
+<div class="info-card">
+  <div class="info-card-head">
+    <p class="info-card-name"><span class="info-card-tag">SPM</span>AdMob Mediation Adapter</p>
+    <span class="info-card-version">Latest 12.14.1</span>
+  </div>
+  <dl class="info-card-meta">
+    <dt>SPM Package</dt><dd><code>https://github.com/mobon/MobWithAdMobAdapter_iOS</code></dd>
+    <dt>Manual installation file</dt><dd><code>MobWithAdMobAdapter.xcframework.zip</code> (Releases, per version)</dd>
+  </dl>
+  <div class="info-card-links">
+    <a class="info-card-main" href="https://github.com/mobon/MobWithAdMobAdapter_iOS/releases" target="_blank">Download from Releases</a>
+    <a href="#/iOS/installation_base?id=install-using-swift-package-manager-spm">Install with SPM</a>
+    <a href="#/iOS/installation_base?id=manual-installation">Install manually</a>
+  </div>
+</div>
+
+| Adapter Version | Release Date | MobWith SDK | Google Mobile Ads SDK | Minimum iOS |
+|---|---|---|---|---|
+| 12.14.1 | 2026-12-21 | Stable 1.4.0<br>Supported 1.4.0 or higher, below 1.5.0 | Stable 12.14.0<br>Supported 12.14.0 or higher, below 12.15.0 | 15.0 |
+
+?> To use the AdMob Adapter, set the AdMob Application ID in your app's `Info.plist`. See [SDKs that require Info.plist settings](/iOS/installation_init?id=sdks-that-require-infoplist-settings).

@@ -6,7 +6,7 @@ SPM, CocoaPods, 수동 설치 중 한 가지 방식을 선택하여 설치합니
 <div class="info-card-grid">
   <div class="info-card">
     <div class="info-card-head"><p class="info-card-name">SPM</p><span class="info-card-version">권장</span></div>
-    <dl class="info-card-meta"><dt>기본 프레임워크</dt><dd>지원</dd><dt>미디에이션 Adapter</dt><dd>AdFit, Moloco 지원<br>그 외 Adapter 순차 추가 예정</dd></dl>
+    <dl class="info-card-meta"><dt>기본 프레임워크</dt><dd>지원</dd><dt>미디에이션 Adapter</dt><dd>AdFit, Moloco, AdMob 지원<br>그 외 Adapter 순차 추가 예정</dd></dl>
     <div class="info-card-links"><a class="info-card-main" href="#/iOS/installation_base?id=spm을-이용하여-설치">SPM 설치 방법</a></div>
   </div>
   <div class="info-card">
@@ -23,7 +23,7 @@ SPM, CocoaPods, 수동 설치 중 한 가지 방식을 선택하여 설치합니
 
 ## SPM을 이용하여 설치
 
-Swift Package Manager(SPM)로 기본 프레임워크와 일부 미디에이션 Adapter(AdFit, Moloco)를 설치할 수 있습니다.
+Swift Package Manager(SPM)로 기본 프레임워크와 일부 미디에이션 Adapter(AdFit, Moloco, AdMob)를 설치할 수 있습니다.
 
 ?> 나머지 Adapter는 SPM으로 순차 추가할 예정입니다. 아직 SPM으로 제공되지 않는 Adapter가 필요하다면 SPM 지원을 기다리거나, 당분간 [CocoaPods](/iOS/installation_base?id=cocoapods를-이용하여-설치)로 SDK와 Adapter를 설치해 주세요. 빠르게 지원이 필요한 경우 별도로 문의 바랍니다.<br>
 지원 현황은 [Adapter Compatibility](/iOS/adapter_compatibility.md)를 참고 바랍니다.
@@ -57,6 +57,9 @@ https://github.com/mobon/MobWithAdFitAdapter_iOS
 
 # MobWithMolocoAdapter (4.13.1 이상, MobWith SDK 1.4.0 이상)
 https://github.com/mobon/MobWithMolocoAdapter_iOS
+
+# MobWithAdMobAdapter (12.14.1 이상, MobWith SDK 1.4.0 이상)
+https://github.com/mobon/MobWithAdMobAdapter_iOS
 ```
 
 Adapter 버전별로 호환되는 MobWith SDK와 미디에이션 대상 SDK 버전은 [Adapter Compatibility](/iOS/adapter_compatibility.md)를 참고 바랍니다.
@@ -140,7 +143,7 @@ pod 'MobWithAdPopcornAdapter', '3.3.2.1.3.34'
 
 ##### Adapter 버전 규칙
 
-CocoaPods로 배포되는 Adapter의 버전은 아래 규칙을 따릅니다. SPM Adapter는 1.0.0부터 별도 버전을 사용하므로 [Adapter Compatibility](/iOS/adapter_compatibility.md)를 참고 바랍니다.
+CocoaPods로 배포되는 Adapter의 버전은 아래 규칙을 따릅니다. SPM Adapter는 별도 버전 규칙을 사용하므로 [Adapter Compatibility](/iOS/adapter_compatibility.md)를 참고 바랍니다.
 
 ```text
 [미디에이션 대상 SDK의 버전].[MobWith SDK의 버전]
@@ -203,7 +206,7 @@ SDK를 수동으로 설치하는 경우 아래 항목을 모두 적용해 주셔
 
 | 구분 | 다운로드 방법 |
 |---|---|
-| AdFit 1.0.0 이상, Moloco | 다운로드 페이지의 Releases에서 사용할 버전의 `[Adapter 이름].xcframework.zip` 파일(예: `MobWithAdFitAdapter.xcframework.zip`)을 다운로드한 뒤, 압축을 풀어 나오는 `.xcframework`를 사용합니다. |
+| AdFit 1.0.0 이상, Moloco, AdMob 12.14.1 이상 | 다운로드 페이지의 Releases에서 사용할 버전의 `[Adapter 이름].xcframework.zip` 파일(예: `MobWithAdFitAdapter.xcframework.zip`)을 다운로드한 뒤, 압축을 풀어 나오는 `.xcframework`를 사용합니다. |
 | 그 외 Adapter | 다운로드 페이지의 브랜치 선택 창에서 Tags 탭으로 버전을 선택한 뒤 `.xcframework`를 다운로드합니다. |
 
 ?> 앞으로 배포되는 프레임워크(기본 프레임워크 포함)는 모두 Releases에 버전별 `[프레임워크 이름].xcframework.zip` 파일로 제공됩니다.

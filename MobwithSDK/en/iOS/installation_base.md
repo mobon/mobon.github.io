@@ -6,7 +6,7 @@ Choose one of the following installation methods: SPM, CocoaPods, or manual inst
 <div class="info-card-grid">
   <div class="info-card">
     <div class="info-card-head"><p class="info-card-name">SPM</p><span class="info-card-version">Recommended</span></div>
-    <dl class="info-card-meta"><dt>Base Framework</dt><dd>Supported</dd><dt>Mediation Adapters</dt><dd>AdFit, Moloco supported<br>More Adapters to be added gradually</dd></dl>
+    <dl class="info-card-meta"><dt>Base Framework</dt><dd>Supported</dd><dt>Mediation Adapters</dt><dd>AdFit, Moloco, AdMob supported<br>More Adapters to be added gradually</dd></dl>
     <div class="info-card-links"><a class="info-card-main" href="#/iOS/installation_base?id=install-using-swift-package-manager-spm">Install with SPM</a></div>
   </div>
   <div class="info-card">
@@ -23,7 +23,7 @@ Choose one of the following installation methods: SPM, CocoaPods, or manual inst
 
 ## Install Using Swift Package Manager (SPM)
 
-You can use Swift Package Manager (SPM) to install the base framework and some mediation Adapters (AdFit, Moloco).
+You can use Swift Package Manager (SPM) to install the base framework and some mediation Adapters (AdFit, Moloco, AdMob).
 
 ?> Other Adapters will be added to SPM gradually. If you need an Adapter that is not yet available via SPM, please wait for SPM support, or install the SDK and Adapters with [CocoaPods](/iOS/installation_base?id=install-using-cocoapods) for the time being. If you need support urgently, please contact us.<br>
 For the current support status, see [Adapter Compatibility](/iOS/adapter_compatibility.md).
@@ -57,6 +57,9 @@ https://github.com/mobon/MobWithAdFitAdapter_iOS
 
 # MobWithMolocoAdapter (4.13.1 or higher, MobWith SDK 1.4.0 or higher)
 https://github.com/mobon/MobWithMolocoAdapter_iOS
+
+# MobWithAdMobAdapter (12.14.1 or higher, MobWith SDK 1.4.0 or higher)
+https://github.com/mobon/MobWithAdMobAdapter_iOS
 ```
 
 For the MobWith SDK and mediation target SDK versions compatible with each Adapter version, see [Adapter Compatibility](/iOS/adapter_compatibility.md).
@@ -140,7 +143,7 @@ pod 'MobWithAdPopcornAdapter', '3.3.2.1.3.34'
 
 ##### Adapter Version Rule
 
-Adapters distributed via CocoaPods follow the version rule below. SPM Adapters use their own versioning starting from 1.0.0, so see [Adapter Compatibility](/iOS/adapter_compatibility.md).
+Adapters distributed via CocoaPods follow the version rule below. SPM Adapters use their own version rule, so see [Adapter Compatibility](/iOS/adapter_compatibility.md).
 
 ```text
 [Version of the mediation target SDK].[Version of the MobWith SDK]
@@ -203,7 +206,7 @@ The download method depends on the Adapter version.
 
 | Type | How to Download |
 |---|---|
-| AdFit 1.0.0 or higher, Moloco | Download the `[Adapter name].xcframework.zip` file (e.g. `MobWithAdFitAdapter.xcframework.zip`) for the version you want from Releases on the download page, unzip it, and use the resulting `.xcframework`. |
+| AdFit 1.0.0 or higher, Moloco, AdMob 12.14.1 or higher | Download the `[Adapter name].xcframework.zip` file (e.g. `MobWithAdFitAdapter.xcframework.zip`) for the version you want from Releases on the download page, unzip it, and use the resulting `.xcframework`. |
 | Other Adapters | Select a version in the Tags tab of the branch selection menu on the download page, then download the `.xcframework`. |
 
 ?> All frameworks released in the future (including the base framework) will be provided as a `[framework name].xcframework.zip` file per version in Releases.

@@ -5,6 +5,7 @@ iOS SDK의 버전별 변경 이력입니다.
 ### 1.4.0 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
 
 - Moloco 미디에이션 Adapter 지원 (MobWithMolocoAdapter 4.13.1, SPM)
+- AdMob 미디에이션 Adapter 지원 (MobWithAdMobAdapter 12.14.1, SPM)
 - Moloco Adapter 초기화 API `setMolocoAppKey(_:)` 추가
 
 ### 1.3.41 <span class="release-date">2026-12-10</span> <!-- {docsify-ignore} -->
