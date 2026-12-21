@@ -6,7 +6,7 @@ Choose one of the following installation methods: SPM, CocoaPods, or manual inst
 <div class="info-card-grid">
   <div class="info-card">
     <div class="info-card-head"><p class="info-card-name">SPM</p><span class="info-card-version">Recommended</span></div>
-    <dl class="info-card-meta"><dt>Base Framework</dt><dd>Supported</dd><dt>Mediation Adapters</dt><dd>AdFit supported<br>More Adapters to be added gradually</dd></dl>
+    <dl class="info-card-meta"><dt>Base Framework</dt><dd>Supported</dd><dt>Mediation Adapters</dt><dd>AdFit, Moloco supported<br>More Adapters to be added gradually</dd></dl>
     <div class="info-card-links"><a class="info-card-main" href="#/iOS/installation_base?id=install-using-swift-package-manager-spm">Install with SPM</a></div>
   </div>
   <div class="info-card">
@@ -23,7 +23,7 @@ Choose one of the following installation methods: SPM, CocoaPods, or manual inst
 
 ## Install Using Swift Package Manager (SPM)
 
-You can use Swift Package Manager (SPM) to install the base framework and some mediation Adapters (AdFit).
+You can use Swift Package Manager (SPM) to install the base framework and some mediation Adapters (AdFit, Moloco).
 
 ?> Other Adapters will be added to SPM gradually. If you need an Adapter that is not yet available via SPM, please wait for SPM support, or install the SDK and Adapters with [CocoaPods](/iOS/installation_base?id=install-using-cocoapods) for the time being. If you need support urgently, please contact us.<br>
 For the current support status, see [Adapter Compatibility](/iOS/adapter_compatibility.md).
@@ -54,6 +54,9 @@ Add a package using the Git URL of the Adapter you want to use. When you add an 
 ```text
 # MobWithAdFitAdapter (1.0.0 or higher)
 https://github.com/mobon/MobWithAdFitAdapter_iOS
+
+# MobWithMolocoAdapter (4.13.1 or higher, MobWith SDK 1.4.0 or higher)
+https://github.com/mobon/MobWithMolocoAdapter_iOS
 ```
 
 For the MobWith SDK and mediation target SDK versions compatible with each Adapter version, see [Adapter Compatibility](/iOS/adapter_compatibility.md).
@@ -81,7 +84,7 @@ In particular, note that the pod name has **changed from `MobWithAD` to `MobWith
 #### <span class="step-label">STEP 1</span>Install MobWithAdSDK
 
 Add `MobWithAdSDK` to your project's `Podfile`, then run `pod install`.<br>
-The example below installs the SDK by specifying version 1.3.41.
+The example below installs the SDK by specifying version 1.4.0.
 
 ```ruby
 # CocoaPods source declarations (the order matters, otherwise pods may not be fetched correctly)
@@ -93,7 +96,7 @@ source 'https://cdn.cocoapods.org/'
 source 'https://github.com/mobon/MobwithAdSpecs.git'
 
 # Add MobWithAdSDK
-pod 'MobWithAdSDK', '1.3.41'
+pod 'MobWithAdSDK', '1.4.0'
 ```
 
 #### <span class="step-label">STEP 2</span>Add Adapter SDKs for Mediation
@@ -200,7 +203,7 @@ The download method depends on the Adapter version.
 
 | Type | How to Download |
 |---|---|
-| AdFit 1.0.0 or higher | Download the `[Adapter name].xcframework.zip` file (e.g. `MobWithAdFitAdapter.xcframework.zip`) for the version you want from Releases on the download page, unzip it, and use the resulting `.xcframework`. |
+| AdFit 1.0.0 or higher, Moloco | Download the `[Adapter name].xcframework.zip` file (e.g. `MobWithAdFitAdapter.xcframework.zip`) for the version you want from Releases on the download page, unzip it, and use the resulting `.xcframework`. |
 | Other Adapters | Select a version in the Tags tab of the branch selection menu on the download page, then download the `.xcframework`. |
 
 ?> All frameworks released in the future (including the base framework) will be provided as a `[framework name].xcframework.zip` file per version in Releases.
@@ -209,6 +212,7 @@ The download method depends on the Adapter version.
 |---|---|---|
 | LevelPlay | [MobWithLevelPlayAdapter_iOS](https://github.com/mobon/MobWithLevelPlayAdapter_iOS) | [LevelPlay SDK](https://docs.unity.com/en-us/grow/levelplay/sdk/ios) |
 | AdFit | [MobWithAdFitAdapter_iOS](https://github.com/mobon/MobWithAdFitAdapter_iOS) | [AdFit SDK](https://adfit.github.io/adfit-ios-sdk/documentation/adfitsdk/) |
+| Moloco | [MobWithMolocoAdapter_iOS](https://github.com/mobon/MobWithMolocoAdapter_iOS) | [Moloco SDK](https://github.com/moloco/moloco-sdk-ios-spm) |
 | Cauly | [MobWithCaulyAdapter_iOS](https://github.com/mobon/MobWithCaulyAdapter_iOS) | [Cauly SDK](https://cauly.gitbook.io/cauly/ios/import-sdk) |
 | AdMob | [MobWithAdMobAdapter_iOS](https://github.com/mobon/MobWithAdMobAdapter_iOS) | [AdMob SDK](https://developers.google.com/admob/ios/quick-start?hl=ko) |
 | ADOP BidMad | [MobWithBidMadAdapter_iOS](https://github.com/mobon/MobWithBidMadAdapter_iOS) | [BidMad SDK](https://github.com/bidmad/Bidmad-iOS?tab=readme-ov-file#bidmadsdk-installation-guide) |
@@ -216,7 +220,7 @@ The download method depends on the Adapter version.
 | Pangle | [MobWithPangleAdapter_iOS](https://github.com/mobon/MobWithPangleAdapter_iOS) | [Pangle SDK](https://www.pangleglobal.com/integration/integrate-pangle-sdk-for-ios) |
 | InMobi | [MobWithInMobiAdapter_iOS](https://github.com/mobon/MobWithInMobiAdapter_iOS) | [InMobi SDK](https://support.inmobi.com/monetize/sdk-documentation/ios-guidelines/overview-ios-guidelines#option-1--integration-via-cocoapods) |
 
-?> For Cauly and AdFit (3.21.24.1.3.34 or lower), you can also download the SDK matching each version from the Adapter download page. For AdFit 1.0.0 or higher, install the AdFit SDK by referring to its SDK installation guide.
+?> For Cauly and AdFit (3.21.24.1.3.34 or lower), you can also download the SDK matching each version from the Adapter download page. For AdFit 1.0.0 or higher and Moloco, install each SDK by referring to its SDK installation guide.
 
 ---
 

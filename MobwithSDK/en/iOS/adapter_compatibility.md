@@ -8,6 +8,7 @@ When you install an Adapter, compatible versions of the MobWith SDK and the medi
 | Adapter | Mediation Target SDK | Latest SPM Version |
 |---|---|---|
 | [MobWithAdFitAdapter](/iOS/adapter_compatibility?id=mobwithadfitadapter) | AdFit | 1.0.0 |
+| [MobWithMolocoAdapter](/iOS/adapter_compatibility?id=mobwithmolocoadapter) | Moloco | 4.13.1 |
 | MobWithAdMobAdapter | AdMob | Coming soon |
 | MobWithCaulyAdapter | Cauly | Coming soon |
 | MobWithDTExchangeAdapter | DT Exchange | Coming soon |
@@ -26,7 +27,10 @@ When you install an Adapter, compatible versions of the MobWith SDK and the medi
 | Stable version | The version used to develop and verify the Adapter. We recommend using this version. |
 | Supported range | The range of versions that can be installed with the Adapter under SPM's Up to Next Minor rule. |
 
-?> SPM Adapters use their own versioning starting from 1.0.0. The [version rule](/iOS/installation_base?id=adapter-version-rule) for CocoaPods Adapters does not apply to SPM Adapters.
+?> SPM Adapter versions consist of the first two digits (x.y) of the mediated SDK version plus the Adapter patch version (z). (e.g. Moloco SDK 4.13 → MobWithMolocoAdapter 4.13.1)<br>
+If a patch version changes the minimum compatible MobWith SDK version, it is noted in the compatibility table below.<br>
+MobWithAdFitAdapter will follow this rule from its next version. (1.0.0 was released before this rule was applied.)<br>
+The [version rule](/iOS/installation_base?id=adapter-version-rule) for CocoaPods Adapters does not apply to SPM Adapters.
 
 ## MobWithAdFitAdapter
 
@@ -51,3 +55,27 @@ When you install an Adapter, compatible versions of the MobWith SDK and the medi
 | 1.0.0 | 2026-11-19 | Stable 1.3.39<br>Supported 1.3.39 or higher, below 1.4.0 | Stable 3.22.7<br>Supported 3.22.7 or higher, below 3.23.0 | 15.0 |
 
 ?> The last CocoaPods version is `3.21.24.1.3.34`. Later versions are distributed via SPM only.
+
+## MobWithMolocoAdapter
+
+<div class="info-card">
+  <div class="info-card-head">
+    <p class="info-card-name"><span class="info-card-tag">SPM</span>Moloco Mediation Adapter</p>
+    <span class="info-card-version">Latest 4.13.1</span>
+  </div>
+  <dl class="info-card-meta">
+    <dt>SPM Package</dt><dd><code>https://github.com/mobon/MobWithMolocoAdapter_iOS</code></dd>
+    <dt>Manual installation file</dt><dd><code>MobWithMolocoAdapter.xcframework.zip</code> (Releases, per version)</dd>
+  </dl>
+  <div class="info-card-links">
+    <a class="info-card-main" href="https://github.com/mobon/MobWithMolocoAdapter_iOS/releases" target="_blank">Download from Releases</a>
+    <a href="#/iOS/installation_base?id=install-using-swift-package-manager-spm">Install with SPM</a>
+    <a href="#/iOS/installation_base?id=manual-installation">Install manually</a>
+  </div>
+</div>
+
+| Adapter Version | Release Date | MobWith SDK | Moloco SDK | Minimum iOS |
+|---|---|---|---|---|
+| 4.13.1 | 2026-12-21 | Stable 1.4.0<br>Supported 1.4.0 or higher, below 1.5.0 | Stable 4.13.1<br>Supported 4.13.1 or higher, below 4.14.0 | 15.0 |
+
+?> To use the Moloco Adapter, set the Moloco AppKey with `setMolocoAppKey(_:)` when initializing the app. See [Mediation SDK Initialization](/iOS/installation_init?id=sdks-initialized-in-code).

@@ -2,7 +2,12 @@
 
 Version history of the iOS SDK.
 
-### 1.3.41 <span class="release-date">2026-12-10</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.4.0 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Added support for the Moloco mediation Adapter (MobWithMolocoAdapter 4.13.1, SPM)
+- Added the Moloco Adapter initialization API `setMolocoAppKey(_:)`
+
+### 1.3.41 <span class="release-date">2026-12-10</span> <!-- {docsify-ignore} -->
 
 - Improved banner ad loading performance
 
