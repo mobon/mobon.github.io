@@ -10,7 +10,6 @@ Android SDK의 버전별 변경 이력입니다.
 
 - Moloco 인앱 비딩 지원 (`MobwithMolocoAdapter` 추가, `MobwithSDK.setMolocoAppKey()` 추가)
   - Moloco 광고를 송출하려면 Moloco Adapter와 Moloco SDK를 추가해야 합니다. 자세한 내용은 [SDK Installation](/Android/installation?id=moloco-추가)을 참고 바랍니다.
-- `MobwithRewardVideoDialog`에 `getRewardTrigger()` 추가
 - 전면 광고(`InterstitialAdActivity`)와 리워드 광고(`RewardVideoAdActivity`) 화면의 세로 고정 방식을 Manifest 설정에서 코드로 변경 (Android 8.0(API 26)에서는 고정하지 않음)
 - `null` 또는 빈 값 전달, 외부 광고 SDK 미포함 등으로 앱이 종료될 수 있던 문제 수정
 

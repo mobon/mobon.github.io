@@ -79,7 +79,6 @@ if (rewardVideoDialog.isLoaded()) {
 | `isLoaded()` | 광고 요청 성공 여부 |
 | `show()` | 광고 송출 |
 | `setMobwithAdCategoryModel(MobwithAdCategoryModel categoryModel)` | 카테고리 타겟팅 광고 기능 |
-| `getRewardTrigger()` | 리워드 지급 타입 반환 (SDK 1.1.2 이상). 광고 로드 완료 후 호출하며 `MediationManager.RewardTrigger`의 `VIEW`(시청형), `CLICK`(클릭형), `UNKNOWN` 중 하나를 반환 |
 
 ## 인앱 랜딩 콜백
 

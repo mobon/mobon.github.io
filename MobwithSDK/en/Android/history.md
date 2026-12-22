@@ -10,7 +10,6 @@ This page lists the version history of the Android SDK.
 
 - Added Moloco in-app bidding support (added `MobwithMolocoAdapter` and `MobwithSDK.setMolocoAppKey()`).
   - To serve Moloco ads, you must add the Moloco adapter and the Moloco SDK. For details, see [SDK Installation](/Android/installation?id=adding-moloco).
-- Added `getRewardTrigger()` to `MobwithRewardVideoDialog`.
 - Changed how the interstitial (`InterstitialAdActivity`) and reward (`RewardVideoAdActivity`) screens are locked to portrait, from the Manifest setting to code (not locked on Android 8.0 (API 26)).
 - Fixed issues that could cause the app to terminate when `null` or empty values were passed or when an external ad SDK was not included.
 

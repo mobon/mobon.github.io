@@ -79,7 +79,6 @@ if (rewardVideoDialog.isLoaded()) {
 | `isLoaded()` | Whether the ad request succeeded |
 | `show()` | Show the ad |
 | `setMobwithAdCategoryModel(MobwithAdCategoryModel categoryModel)` | Category targeting ad feature |
-| `getRewardTrigger()` | Returns the reward trigger type (SDK 1.1.2 or later). Call it after the ad is loaded. Returns one of `VIEW` (view-based), `CLICK` (click-based), or `UNKNOWN` from `MediationManager.RewardTrigger` |
 
 ## In-App Landing Callback
 
