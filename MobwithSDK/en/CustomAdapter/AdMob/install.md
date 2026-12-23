@@ -37,21 +37,23 @@ maven {
 
 Add the following to the `dependencies` block of your app module's `build.gradle(.kts)` file.
 
-!> Starting with AdMob Adapter Android 1.0.2, **the AdMob SDK (NextGen) and MobWith SDK 1.1.1 or later are required.**<br>
+!> AdMob Adapter Android 1.0.3 **requires the AdMob SDK (NextGen) and MobWith SDK 1.1.3 or later.**<br>
 If you are using an older version of the MobWith SDK, update the MobWith SDK to the version below or higher first, and then update the Adapter.
 
 ```kotlin
 // AdMob Mediation Adapter
-implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.2")
+implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.3")
 
 // AdMob SDK (NextGen)
 implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0")
 implementation("com.google.android.gms:play-services-ads-identifier:17.0.0")
 
-// MobWith SDK (minimum 1.1.1)
+// MobWith SDK (minimum 1.1.3)
 implementation("io.github.mobon:mobwithSDK:1.1.3")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
+
+?> Starting with AdMob Adapter 1.0.3, the Adapter no longer includes an AdMob application ID. Set the application ID in your app.
 
 !> NextGen cannot be used together with the existing `play-services-ads`. If the existing Google ad artifacts are included, exclude them by following STEP 3 of the [Migration Guide](/Android/migration-guide.md).
 
@@ -87,22 +89,21 @@ Add a log that prints the Adapter status to the completion callback of the AdMob
 #### **Android**
 
 ```java
-MobileAds.initialize(context, new OnInitializationCompleteListener() {
-    @Override
-    public void onInitializationComplete(@NonNull InitializationStatus initializationStatus) {
-        Log.d("Admob", "AdMob SDK initialized");
+new Thread(() -> MobileAds.initialize(
+        context,
+        new InitializationConfig.Builder("YOUR_APP_ID").build(),
+        initializationStatus -> {
+            Log.d("Admob", "AdMob SDK initialized");
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-            initializationStatus.getAdapterStatusMap().forEach((s, adapterStatus) -> {
-                String log = "Adapter: " + s +
-                        ", State: " + adapterStatus.getInitializationState() +
-                        ", Latency: " + adapterStatus.getLatency() +
-                        ", Description: " + adapterStatus.getDescription();
-                Log.d("Admob", log);
-            });
-        }
-    }
-});
+            Map<String, AdapterStatus> statusMap = initializationStatus.getAdapterStatusMap();
+            for (String adapterName : statusMap.keySet()) {
+                AdapterStatus status = statusMap.get(adapterName);
+                Log.d("Admob", "Adapter: " + adapterName +
+                        ", State: " + status.getInitializationState() +
+                        ", Latency: " + status.getLatency() +
+                        ", Description: " + status.getDescription());
+            }
+        })).start();
 ```
 
 Check the logs in Logcat with the `Admob` tag. If the State of `com.mobwith.admobmediation.AdmobMediationAdapter` is **READY**, the SDK has been installed correctly.

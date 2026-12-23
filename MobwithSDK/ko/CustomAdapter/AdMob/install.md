@@ -26,30 +26,34 @@ Android는 AdMob Adapter, AdMob SDK, MobWith SDK를 함께 추가하고, iOS는 
 
 project 모듈의 `build.gradle(project)` 파일 `repositories` 블록에 추가합니다.
 
+```groovy
 maven {
     url 'https://maven.mobwithad.com/ad/maven-repo/'
     content {
         includeGroup 'io.github.mobon'
     }
 }
+```
 
 app 모듈의 `build.gradle(.kts)` 파일 `dependencies` 블록에 추가합니다.
 
-!> AdMob Adapter Android 1.0.2부터 **AdMob SDK(NextGen)와 MobWith SDK 1.1.1 이상이 필요합니다.**<br>
+!> AdMob Adapter Android 1.0.3은 **AdMob SDK(NextGen)와 MobWith SDK 1.1.3 이상이 필요합니다.**<br>
 이전 버전의 MobWith SDK를 사용하고 있다면 MobWith SDK를 아래 버전 이상으로 먼저 업데이트한 뒤 Adapter를 업데이트해 주세요.
 
 ```kotlin
 // AdMob Mediation Adapter
-implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.2")
+implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.3")
 
 // AdMob SDK (NextGen)
 implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0")
 implementation("com.google.android.gms:play-services-ads-identifier:17.0.0")
 
-// MobWith SDK (최소 1.1.1)
+// MobWith SDK (최소 1.1.3)
 implementation("io.github.mobon:mobwithSDK:1.1.3")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
+
+?> AdMob Adapter 1.0.3부터 Adapter에 AdMob 애플리케이션 ID가 포함되지 않습니다. 애플리케이션 ID는 앱에서 직접 설정해 주세요.
 
 !> NextGen은 기존 `play-services-ads`와 함께 사용할 수 없습니다. 기존 구글 광고 아티팩트가 포함되어 있다면 [Migration Guide](/Android/migration-guide.md)의 STEP 3를 참고하여 제외해 주세요.
 
@@ -85,22 +89,21 @@ pod 'MobWithAdMobMediationAdapter'
 #### **Android**
 
 ```java
-MobileAds.initialize(context, new OnInitializationCompleteListener() {
-    @Override
-    public void onInitializationComplete(@NonNull InitializationStatus initializationStatus) {
-        Log.d("Admob", "AdMob SDK initialized");
+new Thread(() -> MobileAds.initialize(
+        context,
+        new InitializationConfig.Builder("발급받은 APP_ID").build(),
+        initializationStatus -> {
+            Log.d("Admob", "AdMob SDK initialized");
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-            initializationStatus.getAdapterStatusMap().forEach((s, adapterStatus) -> {
-                String log = "Adapter: " + s +
-                        ", State: " + adapterStatus.getInitializationState() +
-                        ", Latency: " + adapterStatus.getLatency() +
-                        ", Description: " + adapterStatus.getDescription();
-                Log.d("Admob", log);
-            });
-        }
-    }
-});
+            Map<String, AdapterStatus> statusMap = initializationStatus.getAdapterStatusMap();
+            for (String adapterName : statusMap.keySet()) {
+                AdapterStatus status = statusMap.get(adapterName);
+                Log.d("Admob", "Adapter: " + adapterName +
+                        ", State: " + status.getInitializationState() +
+                        ", Latency: " + status.getLatency() +
+                        ", Description: " + status.getDescription());
+            }
+        })).start();
 ```
 
 Logcat에서 `Admob` 태그로 로그를 확인합니다. `com.mobwith.admobmediation.AdmobMediationAdapter`의 State가 **READY**로 표시되면 정상적으로 설치된 것입니다.
