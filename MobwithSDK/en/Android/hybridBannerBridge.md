@@ -42,6 +42,17 @@ Refer to the following to assign ad slots on the web page where ads will be disp
 
 ?> `data-media-id` and `data-service-id` are supported in SDK 1.0.112 or later.
 
+### Setting userKey for Reward Ads
+
+When using the reward ad feature, you must set `userKey` on the bridge in your app, along with `data-media-id` and `data-service-id` above. (SDK 1.0.112 or later)<br>
+`userKey` is a value used to identify the user, such as a user ID. Set this to a unique value managed by the media platform.
+
+```java
+bridge.setUserKey("{User Key}");
+```
+
+?> Call `setUserKey()` after [creating the bridge](/Android/hybridBannerBridge?id=_2-create-the-bridge-and-configure-the-webview) and before calling `webViewFinishLoad()`.
+
 ## 2. Create the Bridge and Configure the WebView
 
 Refer to the following to create a HybridBannerBridge and configure the WebView.
@@ -85,6 +96,7 @@ public class MainActivity extends AppCompatActivity {
                 "campaign3",
             ...
         ));
+        bridge.setUserKey("{User Key}"); // Set when using the reward ad feature (SDK 1.0.112 or later)
 
         webView.setWebViewClient(new WebViewClient() {
             @Override
