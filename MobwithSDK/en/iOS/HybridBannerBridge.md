@@ -44,6 +44,17 @@ Refer to the following to assign ad slots on the web page where ads will be disp
 
 ?> `data-media-id` and `data-service-id` are supported in SDK 1.3.34 or later.
 
+### Setting userKey for Reward Ads
+
+When using the reward ad feature, you must set `userKey` on the bridge in your app, along with `data-media-id` and `data-service-id` above. (SDK 1.3.34 or later)<br>
+`userKey` is a value used to identify the user, such as a user ID. Set this to a unique value managed by the media platform.
+
+```swift
+bridge?.userKey = "{User Key}"
+```
+
+?> Set `userKey` after [creating the bridge](/iOS/HybridBannerBridge?id=_2-create-the-bridge-and-configure-the-webview) and before calling `webViewFinishLoad()`.
+
 ## 2. Create the Bridge and Configure the WebView
 
 Refer to the following to create an MMHybridBannerBridge and configure the WebView.
@@ -72,6 +83,7 @@ class ViewController: UIViewController {
             "4b56b65279a94d059eba23ffaf0ad869",
             ...
         ]
+        bridge?.userKey = "{User Key}" // Set when using the reward ad feature (SDK 1.3.34 or later)
         bridge?.adDelegate = self // Register MMHybridBannerBridgeDelegate
 
         // Register the bridge. It handles landing page navigation and other events such as ad clicks on its own.

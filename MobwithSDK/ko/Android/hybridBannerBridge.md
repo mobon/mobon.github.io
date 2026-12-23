@@ -42,6 +42,17 @@ HybridBannerBridge를 이용하여 하이브리드 앱(WebView)의 웹 페이지
 
 ?> `data-media-id`, `data-service-id`는 SDK 1.0.112 이상에서 지원합니다.
 
+### 리워드 광고 userKey 설정
+
+리워드 광고 기능을 사용하는 경우, 위의 `data-media-id`, `data-service-id`와 함께 앱에서 브릿지에 `userKey`를 반드시 설정해야 합니다. (SDK 1.0.112 이상)<br>
+`userKey`는 사용자 ID 등 사용자를 식별하기 위한 값으로, 매체에서 관리하는 고유한 값을 설정해 주세요.
+
+```java
+bridge.setUserKey("{User Key}");
+```
+
+?> `setUserKey()`는 [브릿지를 생성](/Android/hybridBannerBridge?id=_2-브릿지-생성-및-웹뷰-설정)한 뒤 `webViewFinishLoad()`를 호출하기 전에 호출해 주세요.
+
 ## 2. 브릿지 생성 및 웹뷰 설정
 
 아래를 참고하여 HybridBannerBridge를 생성한 뒤 웹뷰 설정을 진행합니다.
@@ -85,6 +96,7 @@ public class MainActivity extends AppCompatActivity {
                 "campaign3",
             ...
         ));
+        bridge.setUserKey("{User Key}"); // 리워드 광고 기능을 사용하는 경우 설정 (SDK 1.0.112 이상)
 
         webView.setWebViewClient(new WebViewClient() {
             @Override

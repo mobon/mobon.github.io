@@ -44,6 +44,17 @@ MMHybridBannerBridge를 이용하여 하이브리드 앱(WKWebView)의 웹 페�
 
 ?> `data-media-id`, `data-service-id`는 SDK 1.3.34 이상에서 지원합니다.
 
+### 리워드 광고 userKey 설정
+
+리워드 광고 기능을 사용하는 경우, 위의 `data-media-id`, `data-service-id`와 함께 앱에서 브릿지에 `userKey`를 반드시 설정해야 합니다. (SDK 1.3.34 이상)<br>
+`userKey`는 사용자 ID 등 사용자를 식별하기 위한 값으로, 매체에서 관리하는 고유한 값을 설정해 주세요.
+
+```swift
+bridge?.userKey = "{User Key}"
+```
+
+?> `userKey`는 [브릿지를 생성](/iOS/HybridBannerBridge?id=_2-브릿지-생성-및-웹뷰-설정)한 뒤 `webViewFinishLoad()`를 호출하기 전에 설정해 주세요.
+
 ## 2. 브릿지 생성 및 웹뷰 설정
 
 아래를 참고하여 MMHybridBannerBridge를 생성한 뒤 웹뷰 설정을 진행합니다.
@@ -72,6 +83,7 @@ class ViewController: UIViewController {
             "4b56b65279a94d059eba23ffaf0ad869",
             ...
         ]
+        bridge?.userKey = "{User Key}" // 리워드 광고 기능을 사용하는 경우 설정 (SDK 1.3.34 이상)
         bridge?.adDelegate = self // MMHybridBannerBridgeDelegate 등록
 
         // 브릿지를 등록합니다. 광고 클릭 등의 이벤트 발생 시 자체적으로 랜딩 페이지 이동 등을 처리합니다.
