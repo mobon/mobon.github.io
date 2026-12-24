@@ -13,13 +13,13 @@ MobwithFreePassAdView bannerView = new MobwithFreePassAdView(context)
                                               .setBannerUnitId(YOUR_UNIT_ID);                                            
 
 // 광고 매체 이름을 지정 합니다.
-//현재 기본값으로 '후후'가 적용되어 있으며, 해당값 지정시 광고뷰 상단의 '##와 함께하는 광고 프리패스'에서 '##'부분이 변경됩니다.
+// 광고뷰 상단의 '##와 함께하는 광고 프리패스'에서 '##' 부분에 표시되므로 반드시 설정해 주세요.
 freePassAdView.setMcName("{광고 매체 이름}");
 
 // 광고 매체 로고 이미지를 적용합니다.
 // 광고부 좌측 상단에 로고 이미지가 표시되며, 높이값은 10dp로 고정됩니다. 
-// 현재 기본값으로 후후 로고가 적용되어 있으므로, 별도로 지정하지 않으면 후후로고가 표시됩니다.
-freePassAdView.setMcLogoImage(getResources().getDrawable(com.mobwith.sdk.R.drawable.logo_whowho));
+// 매체의 로고가 표시되도록 반드시 설정해 주세요.
+freePassAdView.setMcLogoImage(getResources().getDrawable(R.drawable.your_logo));
 
 
 //프리패스 배너뷰의 Listener를 등록합니다.  MobWithBannerView와 달리 iFreePassBannerCallback을 등록해주셔야 합니다.

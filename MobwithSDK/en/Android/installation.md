@@ -339,7 +339,7 @@ MobwithSDK.getInstance().setDTExChangeAppKey("provided AppKey");
 You must implement the DT Exchange SDK in `build.gradle`. (Optimized for `com.fyber:marketplace-sdk:8.3.8`.)
 
 ```groovy
-implementation 'com.coupang:ads:1.3.0'
+implementation 'com.fyber:marketplace-sdk:8.4.5'
 ```
 
 ### Adding the Inmobi SDK
@@ -389,7 +389,7 @@ allprojects {
 ```
 
 ```groovy
-implementation 'com.coupang:ads:1.3.0'
+implementation 'com.fsn.cauly:cauly-sdk:3.5.41'
 ```
 
 ### Adding the AdPopcorn SDK

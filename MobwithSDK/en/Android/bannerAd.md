@@ -244,6 +244,8 @@ banner.setServiceId("Set the ServiceId");
 banner.setMediaId("Set the MediaId");
 ```
 
+?> The reward feature does not apply to ads from external mediation SDKs, and the Affordance is not displayed on them.
+
 ### Reward Callback
 
 ?> Supported in SDK 1.0.112 or later.

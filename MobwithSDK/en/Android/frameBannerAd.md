@@ -4,7 +4,7 @@ This page describes how to use MobwithFrameBannerView, a banner ad that places k
 
 ## FrameBannerView Native Container Setup
 
-In addition to Sortlist FrameAD, FrameBannerView requires a native layout to display direct ads and network ads.<br>
+In addition to frame ads, FrameBannerView requires a native layout to display direct ads and network ads.<br>
 Below is example code for setting up the native layout.
 
 !> When using it, **set the background color to white**.

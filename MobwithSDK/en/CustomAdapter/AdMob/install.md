@@ -53,7 +53,7 @@ implementation("io.github.mobon:mobwithSDK:1.1.3")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
 
-?> Starting with AdMob Adapter 1.0.3, the Adapter no longer includes an AdMob application ID. Set the application ID in your app.
+?> Set the AdMob application ID directly in your app. (Required for Adapter 1.0.3 or later)
 
 !> NextGen cannot be used together with the existing `play-services-ads`. If the existing Google ad artifacts are included, exclude them by following STEP 3 of the [Migration Guide](/Android/migration-guide.md).
 

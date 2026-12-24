@@ -193,6 +193,8 @@ nativeAdView.performAdClicked();
 ....
 ```
 
+!> **사용자가 직접 누른 버튼에서만 호출**해 주세요. 사용자 동작 없이 호출하면 안 됩니다.
+
 ## 메인 광고 이미지 ScaleType 적용 기능
 
 광고의 메인 이미지에 직접 ScaleType을 지정하기 위한 기능입니다. (이미지 깨짐 현상 방지)<br>
@@ -210,7 +212,7 @@ nativeAdView.useImageViewScaleType(true);
 SDK 1.0.117부터 하우스 배너는 이미지 대신 아이콘과 문구로 표시됩니다.
 
 광고 요청이 완료된 시점부터 실제 광고가 송출되기 전까지 하우스 배너를 표시하는 기능입니다. (기본값 `false`)<br>
-`true`로 설정하면 광고를 표시하는 컨테이너에 하우스 배너(쿠팡 아이콘과 문구)가 표시되고, 실제 광고가 송출되면 사라집니다.<br>
+`true`로 설정하면 광고를 표시하는 컨테이너에 하우스 배너(기본 아이콘과 문구)가 표시되고, 실제 광고가 송출되면 사라집니다.<br>
 `false`로 설정하면 이미 표시 중인 하우스 배너도 즉시 제거됩니다.
 
 ```java
@@ -314,6 +316,8 @@ nativeAdView.setUserKey("발급받은 UserKey");
 nativeAdView.setServiceId("발급받은 ServiceId");
 nativeAdView.setMediaId("발급받은 MediaId");
 ```
+
+?> 외부 미디에이션 SDK 광고에는 리워드 기능이 적용되지 않으며, Affordance도 표시되지 않습니다.
 
 ### 리워드 Affordance 커스텀
 

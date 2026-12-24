@@ -106,14 +106,14 @@ Version history of the iOS SDK.
 ### 1.3.22 <span class="release-date">2026-08-20</span> <!-- {docsify-ignore} -->
 
 - Added NativeAdView support
-- Reapplied the close button to BannerView
+- Improved the banner ad close button
 - Fixed a memory-release issue
 - MobWithBidMadAdapter released '6.13.6.1.3.21'
 - Fixed minor bugs
 
 ### 1.3.20 <span class="release-date">2026-08-05</span> <!-- {docsify-ignore} -->
 
-- Removed 'useCloseButton' from MobWithAdView (Banner Ad) to comply with AdMob and other advertising policies.
+- Changed the banner ad close button
 - Minor bug fixes
 
 ### 1.3.19 (Additional) <span class="release-date">2026-07-28</span> <!-- {docsify-ignore} -->

@@ -4,7 +4,7 @@ MobwithFrameBannerView를 이용하여 광고주로부터 제공받은 주요 �
 
 ## FrameBannerView Native Container 설정
 
-FrameBannerView는 Sortlist의 FrameAD 외에 직광고 및 네트워크 광고를 노출하기 위해 네이티브 레이아웃 설정이 필요합니다.<br>
+FrameBannerView는 프레임 광고 외에 직광고 및 네트워크 광고를 노출하기 위해 네이티브 레이아웃 설정이 필요합니다.<br>
 아래는 네이티브 레이아웃을 설정하는 예시 코드입니다.
 
 !> 사용 시 **배경색을 흰색으로 설정**해 주세요.

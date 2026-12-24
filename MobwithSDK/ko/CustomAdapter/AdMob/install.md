@@ -53,7 +53,7 @@ implementation("io.github.mobon:mobwithSDK:1.1.3")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
 
-?> AdMob Adapter 1.0.3부터 Adapter에 AdMob 애플리케이션 ID가 포함되지 않습니다. 애플리케이션 ID는 앱에서 직접 설정해 주세요.
+?> AdMob 애플리케이션 ID는 앱에서 직접 설정해 주세요. (Adapter 1.0.3 이상 필수)
 
 !> NextGen은 기존 `play-services-ads`와 함께 사용할 수 없습니다. 기존 구글 광고 아티팩트가 포함되어 있다면 [Migration Guide](/Android/migration-guide.md)의 STEP 3를 참고하여 제외해 주세요.
 

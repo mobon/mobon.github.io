@@ -149,6 +149,8 @@ BidMad SDK를 이용하여 NativeAd를 송출하려면 **`nativeAdRootView`를 `
 nativeAdView.performAdClicked()
 ```
 
+!> **사용자가 직접 누른 버튼에서만 호출**해 주세요. 사용자 동작 없이 호출하면 안 됩니다.
+
 ### adDelegate
 
 콜백을 받기 위한 Delegate는 [MobWithADViewDelegate](/iOS/banner?id=mobwithadviewdelegate)를 사용합니다.
@@ -310,6 +312,8 @@ nativeAdView.mediaId = "{Media ID}"
 nativeAdView.serviceId = "{Service ID}"
 nativeAdView.userKey = "{User Key}"
 ```
+
+?> 외부 미디에이션 SDK 광고에는 리워드 기능이 적용되지 않으며, Affordance도 표시되지 않습니다.
 
 ### 리워드 Affordance 커스텀
 

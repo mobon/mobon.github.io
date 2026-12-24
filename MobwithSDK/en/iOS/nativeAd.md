@@ -149,6 +149,8 @@ If you cannot trigger an ad click via `gotoSiteButton`, call this method from a 
 nativeAdView.performAdClicked()
 ```
 
+!> **Call this only from a button that the user taps directly.** Do not call it without a user action.
+
 ### adDelegate
 
 The Delegate for receiving callbacks is [MobWithADViewDelegate](/iOS/banner?id=mobwithadviewdelegate).
@@ -310,6 +312,8 @@ nativeAdView.mediaId = "{Media ID}"
 nativeAdView.serviceId = "{Service ID}"
 nativeAdView.userKey = "{User Key}"
 ```
+
+?> The reward feature does not apply to ads from external mediation SDKs, and the Affordance is not displayed on them.
 
 ### Customizing the Reward Affordance
 

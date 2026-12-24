@@ -244,6 +244,8 @@ banner.setServiceId("발급받은 ServiceId");
 banner.setMediaId("발급받은 MediaId");
 ```
 
+?> 외부 미디에이션 SDK 광고에는 리워드 기능이 적용되지 않으며, Affordance도 표시되지 않습니다.
+
 ### 리워드 콜백
 
 ?> SDK 1.0.112 이상에서 지원합니다.

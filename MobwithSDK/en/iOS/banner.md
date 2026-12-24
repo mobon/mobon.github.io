@@ -103,6 +103,8 @@ mobWithAdView.serviceId = "{Service ID}"
 mobWithAdView.userKey = "{User Key}"
 ```
 
+?> The reward feature does not apply to ads from external mediation SDKs, and the Affordance is not displayed on them.
+
 ### Customizing the Reward Affordance
 
 ?> Supported in SDK 1.3.34 or later.

@@ -106,14 +106,14 @@ iOS SDK의 버전별 변경 이력입니다.
 ### 1.3.22 <span class="release-date">2026-08-20</span> <!-- {docsify-ignore} -->
 
 - NativeAdView 기능 추가
-- BannerView에 닫기 버튼 재적용
+- 배너 광고 닫기 버튼 기능 개선
 - 메모리 해제 이슈 수정
 - MobWithBidMadAdapter '6.13.6.1.3.21' 버전 배포
 - 마이너 오류 수정
 
 ### 1.3.20 <span class="release-date">2026-08-05</span> <!-- {docsify-ignore} -->
 
-- MobWithAdView(배너광고)의 useCloseButton 기능 삭제 (AdMob등 정책 이슈)
+- 배너 광고 닫기 버튼 기능 변경
 - 마이너 오류 수정
 
 ### 1.3.19 (추가) <span class="release-date">2026-07-28</span> <!-- {docsify-ignore} -->

@@ -193,6 +193,8 @@ nativeAdView.performAdClicked();
 ....
 ```
 
+!> **Call this only from a button that the user taps directly.** Do not call it without a user action.
+
 ## Main Ad Image ScaleType
 
 This feature lets you directly specify the ScaleType for the main ad image (prevents image distortion).<br>
@@ -210,7 +212,7 @@ nativeAdView.useImageViewScaleType(true);
 From SDK 1.0.117, the house banner is displayed as an icon and text instead of an image.
 
 Displays a house banner from the moment the ad request completes until the actual ad is shown. (Default: `false`)<br>
-When set to `true`, a house banner (Coupang icon and text) is displayed in the container that shows the ad, and it disappears once the actual ad is shown.<br>
+When set to `true`, a house banner (default icon and text) is displayed in the container that shows the ad, and it disappears once the actual ad is shown.<br>
 When set to `false`, a house banner that is already displayed is removed immediately.
 
 ```java
@@ -314,6 +316,8 @@ nativeAdView.setUserKey("Issued UserKey");
 nativeAdView.setServiceId("Issued ServiceId");
 nativeAdView.setMediaId("Issued MediaId");
 ```
+
+?> The reward feature does not apply to ads from external mediation SDKs, and the Affordance is not displayed on them.
 
 ### Customizing the Reward Affordance
 

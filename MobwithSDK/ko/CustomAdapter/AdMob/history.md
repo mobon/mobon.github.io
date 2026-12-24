@@ -4,7 +4,7 @@ AdMob Adapter SDK의 버전별 변경 이력입니다.
 
 ### 1.0.3 <span class="release-date">2026-12-23</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
 
-- Android : Adapter에 포함되어 있던 AdMob 애플리케이션 ID 설정 제거
+- Android : 오류 수정 및 성능 개선
 - Android : 필요한 MobWith SDK 최소 버전을 1.1.3으로 상향
 
 ### 1.0.2 <span class="release-date">2026-12-15</span> <!-- {docsify-ignore} -->
