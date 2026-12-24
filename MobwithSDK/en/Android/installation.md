@@ -480,7 +480,7 @@ You must implement the Admob SDK in `build.gradle`. (Optimized for `com.google.a
 
 ### Adding Moloco
 
-To use Moloco in-app bidding, add the Moloco adapter and the Moloco SDK, and set the AppKey. (SDK 1.1.3 or later)
+To use Moloco ads, add the Moloco adapter and the Moloco SDK, and set the AppKey. (SDK 1.1.3 or later)
 
 ##### build.gradle Configuration
 

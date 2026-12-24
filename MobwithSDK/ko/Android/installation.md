@@ -484,7 +484,7 @@ implementation("com.google.android.gms:play-services-ads:25.4.0")
 
 ### Moloco 추가
 
-Moloco 인앱 비딩을 사용하려면 Moloco Adapter와 Moloco SDK를 추가하고 AppKey를 설정해야 합니다. (SDK 1.1.3 이상)
+Moloco 광고를 사용하려면 Moloco Adapter와 Moloco SDK를 추가하고 AppKey를 설정해야 합니다. (SDK 1.1.3 이상)
 
 ##### build.gradle 설정
 
