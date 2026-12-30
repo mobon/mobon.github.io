@@ -2,7 +2,12 @@
 
 Version history of the iOS SDK.
 
-### 1.4.0 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.4.1 <span class="release-date">2026-12-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Improved interstitial and rewarded ad features
+- Minor bug fixes and performance improvements
+
+### 1.4.0 <span class="release-date">2026-12-21</span> <!-- {docsify-ignore} -->
 
 - Added support for the Moloco mediation Adapter (MobWithMolocoAdapter 4.13.1, SPM)
 - Added support for the AdMob mediation Adapter (MobWithAdMobAdapter 12.14.1, SPM)
