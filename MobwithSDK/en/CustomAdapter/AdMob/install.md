@@ -37,12 +37,12 @@ maven {
 
 Add the following to the `dependencies` block of your app module's `build.gradle(.kts)` file.
 
-!> AdMob Adapter Android 1.0.3 **requires the AdMob SDK (NextGen) and MobWith SDK 1.1.3 or later.**<br>
+!> AdMob Adapter Android 1.6.0.1 **requires the AdMob SDK (NextGen) and MobWith SDK 1.1.3 or later.**<br>
 If you are using an older version of the MobWith SDK, update the MobWith SDK to the version below or higher first, and then update the Adapter.
 
 ```kotlin
 // AdMob Mediation Adapter
-implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.3")
+implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.6.0.1")
 
 // AdMob SDK (NextGen)
 implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0")

@@ -2,7 +2,11 @@
 
 Version history of the AdMob Adapter SDK.
 
-### 1.0.3 <span class="release-date">2026-12-23</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.6.0.1 <span class="release-date">2026-12-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Android: Bug fixes and performance improvements.
+
+### 1.0.3 <span class="release-date">2026-12-23</span> <!-- {docsify-ignore} -->
 
 - Android: Bug fixes and performance improvements.
 - Android: Raised the minimum required MobWith SDK version to 1.1.3.

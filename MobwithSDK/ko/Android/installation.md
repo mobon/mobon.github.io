@@ -58,7 +58,7 @@ app 단위 `build.gradle`에 `com.google.android.gms:play-services-ads-identifie
 ```groovy
 dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
-    implementation 'io.github.mobon:mobwithSDK:1.1.3'
+    implementation 'io.github.mobon:mobwithSDK:1.1.4'
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```
@@ -88,14 +88,14 @@ SDK 1.1.1부터 Google 광고 SDK의 NextGen 대응을 위해 구글 광고 Adap
 #### **기존 구글 SDK**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapter:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapter:25.4.0.1'
 implementation 'com.google.android.gms:play-services-ads:25.4.0'
 ```
 
 #### **NextGen**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.6.0.1'
 implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0'
 ```
 
@@ -489,13 +489,13 @@ Moloco 광고를 사용하려면 Moloco Adapter와 Moloco SDK를 추가하고 Ap
 ##### build.gradle 설정
 
 ```groovy
-implementation 'io.github.mobon:mobwithMolocoAdapter:4.15.0.2'
+implementation 'io.github.mobon:mobwithMolocoAdapter:4.15.0.3'
 implementation 'com.moloco.sdk:moloco-sdk:4.15.0'
 ```
 
 ?> Moloco Adapter는 Moloco SDK 4.15.0 기준으로 제공됩니다. Moloco SDK는 minSdkVersion 23 이상을 요구합니다.
 
-!> Moloco Adapter `4.15.0.2`는 MobWith SDK **1.1.3** 이상을 사용해야 합니다.
+!> Moloco Adapter `4.15.0.3`은 MobWith SDK **1.1.3** 이상을 사용해야 합니다.
 
 ##### AppKey 설정
 

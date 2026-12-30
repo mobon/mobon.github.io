@@ -37,12 +37,12 @@ maven {
 
 app 모듈의 `build.gradle(.kts)` 파일 `dependencies` 블록에 추가합니다.
 
-!> AdMob Adapter Android 1.0.3은 **AdMob SDK(NextGen)와 MobWith SDK 1.1.3 이상이 필요합니다.**<br>
+!> AdMob Adapter Android 1.6.0.1은 **AdMob SDK(NextGen)와 MobWith SDK 1.1.3 이상이 필요합니다.**<br>
 이전 버전의 MobWith SDK를 사용하고 있다면 MobWith SDK를 아래 버전 이상으로 먼저 업데이트한 뒤 Adapter를 업데이트해 주세요.
 
 ```kotlin
 // AdMob Mediation Adapter
-implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.0.3")
+implementation("io.github.mobon:mobwithAdMobMediationAdapter:1.6.0.1")
 
 // AdMob SDK (NextGen)
 implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0")

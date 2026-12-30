@@ -2,7 +2,12 @@
 
 Android SDK의 버전별 변경 이력입니다.
 
-### 1.1.3 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.4 <span class="release-date">2026-12-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- 스크립트 전면 광고 지원
+- 오류 수정 및 성능 개선
+
+### 1.1.3 <span class="release-date">2026-12-21</span> <!-- {docsify-ignore} -->
 
 - Moloco 광고 지원 ([SDK Installation](/Android/installation?id=moloco-추가) 참고)
 - 오류 수정 및 성능 개선

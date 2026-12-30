@@ -9,8 +9,8 @@ SDK 1.1.1 이상으로 업데이트할 때 필요한 변경 사항을 안내합�
 
 | 사용 중인 구글 광고 SDK | 추가할 Adapter |
 |---|---|
-| 기존 구글 SDK (`com.google.android.gms:play-services-ads:25.4.0`) | `MobwithGoogleAdapter:1.0.1` |
-| NextGen (`com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0`) | `MobwithGoogleAdapterNextGen:1.0.1` |
+| 기존 구글 SDK (`com.google.android.gms:play-services-ads:25.4.0`) | `MobwithGoogleAdapter:25.4.0.1` |
+| NextGen (`com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0`) | `MobwithGoogleAdapterNextGen:1.6.0.1` |
 
 !> Adapter는 **둘 중 하나만** 추가해야 합니다. 구글의 기존 SDK와 NextGen SDK는 한 앱에 함께 사용할 수 없습니다.<br>
 Adapter가 추가되지 않으면 구글 광고는 송출되지 않습니다.
@@ -22,7 +22,7 @@ Adapter가 추가되지 않으면 구글 광고는 송출되지 않습니다.
 app 단위 `build.gradle`의 MobWith SDK 버전을 1.1.1 이상으로 올립니다.
 
 ```groovy
-implementation 'io.github.mobon:mobwithSDK:1.1.3'
+implementation 'io.github.mobon:mobwithSDK:1.1.4'
 ```
 
 #### <span class="step-label">STEP 2</span>구글 광고 Adapter 추가
@@ -34,14 +34,14 @@ implementation 'io.github.mobon:mobwithSDK:1.1.3'
 #### **기존 구글 SDK**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapter:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapter:25.4.0.1'
 implementation 'com.google.android.gms:play-services-ads:25.4.0'
 ```
 
 #### **NextGen**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.6.0.1'
 implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0'
 ```
 

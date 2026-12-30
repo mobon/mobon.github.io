@@ -54,7 +54,7 @@ Add `com.google.android.gms:play-services-ads-identifier` and the latest version
 ```groovy
 dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.3.0'
-    implementation 'io.github.mobon:mobwithSDK:1.1.3'
+    implementation 'io.github.mobon:mobwithSDK:1.1.4'
     implementation 'com.github.Dimezis:BlurView:version-3.2.0'
 }
 ```
@@ -84,14 +84,14 @@ Add one adapter that matches the Google ad SDK version used in your app, togethe
 #### **Existing Google SDK**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapter:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapter:25.4.0.1'
 implementation 'com.google.android.gms:play-services-ads:25.4.0'
 ```
 
 #### **NextGen**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.6.0.1'
 implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0'
 ```
 
@@ -485,13 +485,13 @@ To use Moloco ads, add the Moloco adapter and the Moloco SDK, and set the AppKey
 ##### build.gradle Configuration
 
 ```groovy
-implementation 'io.github.mobon:mobwithMolocoAdapter:4.15.0.2'
+implementation 'io.github.mobon:mobwithMolocoAdapter:4.15.0.3'
 implementation 'com.moloco.sdk:moloco-sdk:4.15.0'
 ```
 
 ?> The Moloco adapter is provided based on Moloco SDK 4.15.0. The Moloco SDK requires minSdkVersion 23 or higher.
 
-!> Moloco adapter `4.15.0.2` requires MobWith SDK **1.1.3** or later.
+!> Moloco adapter `4.15.0.3` requires MobWith SDK **1.1.3** or later.
 
 ##### Set the AppKey
 

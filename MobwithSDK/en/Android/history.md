@@ -2,7 +2,12 @@
 
 This page lists the version history of the Android SDK.
 
-### 1.1.3 <span class="release-date">2026-12-21</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+### 1.1.4 <span class="release-date">2026-12-30</span><span class="release-badge">Latest</span> <!-- {docsify-ignore} -->
+
+- Added support for script interstitial ads.
+- Bug fixes and performance improvements.
+
+### 1.1.3 <span class="release-date">2026-12-21</span> <!-- {docsify-ignore} -->
 
 - Added support for Moloco ads (see [SDK Installation](/Android/installation?id=adding-moloco)).
 - Bug fixes and performance improvements.

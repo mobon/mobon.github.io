@@ -9,8 +9,8 @@ To serve Google ads (AdMob / ADMANAGER), you must add the adapter that matches t
 
 | Google ad SDK in use | Adapter to add |
 |---|---|
-| Existing Google SDK (`com.google.android.gms:play-services-ads:25.4.0`) | `MobwithGoogleAdapter:1.0.1` |
-| NextGen (`com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0`) | `MobwithGoogleAdapterNextGen:1.0.1` |
+| Existing Google SDK (`com.google.android.gms:play-services-ads:25.4.0`) | `MobwithGoogleAdapter:25.4.0.1` |
+| NextGen (`com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0`) | `MobwithGoogleAdapterNextGen:1.6.0.1` |
 
 !> Add **only one** of the adapters. The existing Google SDK and the NextGen SDK cannot be used together in one app.<br>
 If no adapter is added, Google ads will not be served.
@@ -22,7 +22,7 @@ If no adapter is added, Google ads will not be served.
 Raise the MobWith SDK version in your app-level `build.gradle` to 1.1.1 or later.
 
 ```groovy
-implementation 'io.github.mobon:mobwithSDK:1.1.3'
+implementation 'io.github.mobon:mobwithSDK:1.1.4'
 ```
 
 #### <span class="step-label">STEP 2</span>Add the Google ad adapter
@@ -34,14 +34,14 @@ Add the adapter that matches the Google ad SDK you use, together with the Google
 #### **Existing Google SDK**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapter:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapter:25.4.0.1'
 implementation 'com.google.android.gms:play-services-ads:25.4.0'
 ```
 
 #### **NextGen**
 
 ```groovy
-implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.0.1'
+implementation 'io.github.mobon:mobwithGoogleAdapterNextGen:1.6.0.1'
 implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0'
 ```
 
