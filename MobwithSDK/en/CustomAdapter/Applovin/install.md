@@ -22,31 +22,35 @@ On Android, add the AppLovin MAX Adapter, the AppLovin MAX SDK, and the MobWith 
 
 | Platform | Adapter Version | Minimum MobWith SDK Version |
 |---|---|---|
-| Android | 1.1.3 | 1.0.111 |
+| Android | 13.6.3.3 | 1.1.4 |
 | iOS | 1.1.0 | 1.3.34 |
 
-!> Starting with AppLovin MAX Adapter Android 1.1.1 / iOS 1.1.0, **the minimum required MobWith SDK version has been raised.**<br>
-If you are using an older version of the MobWith SDK, update the MobWith SDK to the version above or later first, and then update the Adapter.
+!> Starting with AppLovin MAX Adapter Android 13.6.3.3 / iOS 1.1.0, **the minimum required MobWith SDK version has been raised.**<br>
+If you are using an older version of the MobWith SDK, update the MobWith SDK to the version above or later first, and then update the Adapter.<br>
+Starting with 13.6.3.3, the Android Adapter uses a new version scheme and artifact name. Remove the existing `MobwithApplovinMediationAdapter` declaration and add the new one.
 
 <!-- tabs:start -->
 
 #### **Android**
 
+!> The Android Adapter requires **minSdk 28 or higher**.
+
 Add the following to the `dependencies` block of your app module's `build.gradle(.kts)` file.
 
 ```kotlin
 // AppLovin MAX Mediation Adapter
-implementation("io.github.mobon:MobwithApplovinMediationAdapter:1.1.1")
+implementation("io.github.mobon:mobwithApplovinMediationAdapter:13.6.3.3")
 
 // AppLovin MAX SDK
 implementation("com.applovin:applovin-sdk:+@aar")
 
-// MobWith SDK (minimum 1.0.111)
-implementation("com.google.android.gms:play-services-ads:23.0.0")
+// MobWith SDK (minimum 1.1.4)
 implementation("com.google.android.gms:play-services-ads-identifier:17.1.0")
-implementation("io.github.mobon:mobwithSDK:1.0.111")
+implementation("io.github.mobon:mobwithSDK:1.1.4")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
+
+?> To also serve Google ads through MobWith, you need to add a Google ads Adapter. See [Gradle Configuration](/Android/installation?id=gradle-configuration).
 
 #### **iOS**
 

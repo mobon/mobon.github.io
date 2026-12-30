@@ -22,31 +22,35 @@ Android는 AppLovin MAX Adapter, AppLovin MAX SDK, MobWith SDK를 함께 추가�
 
 | 플랫폼 | Adapter 버전 | 최소 MobWith SDK 버전 |
 |---|---|---|
-| Android | 1.1.3 | 1.0.111 |
+| Android | 13.6.3.3 | 1.1.4 |
 | iOS | 1.1.0 | 1.3.34 |
 
-!> AppLovin MAX Adapter Android 1.1.1 / iOS 1.1.0부터 **필요한 MobWith SDK 최소 버전이 올라갔습니다.**<br>
-이전 버전의 MobWith SDK를 사용하고 있다면 MobWith SDK를 위 버전 이상으로 먼저 업데이트한 뒤 Adapter를 업데이트해 주세요.
+!> AppLovin MAX Adapter Android 13.6.3.3 / iOS 1.1.0부터 **필요한 MobWith SDK 최소 버전이 올라갔습니다.**<br>
+이전 버전의 MobWith SDK를 사용하고 있다면 MobWith SDK를 위 버전 이상으로 먼저 업데이트한 뒤 Adapter를 업데이트해 주세요.<br>
+Android Adapter는 13.6.3.3부터 버전 체계와 아티팩트 이름이 바뀌었습니다. 기존 `MobwithApplovinMediationAdapter` 선언은 삭제하고 새 이름으로 추가해 주세요.
 
 <!-- tabs:start -->
 
 #### **Android**
 
+!> Android Adapter는 **minSdk 28 이상**에서 사용할 수 있습니다.
+
 app 모듈의 `build.gradle(.kts)` 파일 `dependencies` 블록에 추가합니다.
 
 ```kotlin
 // AppLovin MAX Mediation Adapter
-implementation("io.github.mobon:MobwithApplovinMediationAdapter:1.1.1")
+implementation("io.github.mobon:mobwithApplovinMediationAdapter:13.6.3.3")
 
 // AppLovin MAX SDK
 implementation("com.applovin:applovin-sdk:+@aar")
 
-// MobWith SDK (최소 1.0.111)
-implementation("com.google.android.gms:play-services-ads:23.0.0")
+// MobWith SDK (최소 1.1.4)
 implementation("com.google.android.gms:play-services-ads-identifier:17.1.0")
-implementation("io.github.mobon:mobwithSDK:1.0.111")
+implementation("io.github.mobon:mobwithSDK:1.1.4")
 implementation("com.github.Dimezis:BlurView:version-3.2.0")
 ```
+
+?> MobWith를 통해 구글 광고도 송출하려면 구글 광고 Adapter를 추가해야 합니다. [Gradle 설정](/Android/installation?id=gradle-설정)을 참고해 주세요.
 
 #### **iOS**
 

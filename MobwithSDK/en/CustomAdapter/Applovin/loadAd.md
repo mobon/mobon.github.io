@@ -139,3 +139,12 @@ Once the setup is complete, an Ad Unit ID is generated as shown below.
 ![Ad Unit ID generated](./img/ad_units_4.png)
 
 The setup is complete.
+
+## 4. Native Ads <!-- {docsify-ignore} -->
+
+The Android Adapter supports image and video native ads. If you use the AppLovin MAX manual native integration, check the following.
+
+- **You must specify** the CTA button ID and the media view ID in `MaxNativeAdViewBinder`.
+- Create a new `MaxNativeAdView` every time you load an ad, and release the previous ad with `destroy()`. Reusing the view may stop the CTA click from working.
+- Videos play in a loop with the sound muted. Users can turn the sound on with the button at the bottom left.
+- A video ad pauses when more than half of it is hidden or the app goes to the background.

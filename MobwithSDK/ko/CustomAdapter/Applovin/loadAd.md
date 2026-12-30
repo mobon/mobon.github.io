@@ -139,3 +139,12 @@ Custom Parameters 필드에 아래 형식의 JSON을 입력합니다.
 ![Ad Unit ID 생성 화면](./img/ad_units_4.png)
 
 설정이 완료되었습니다.
+
+## 4. 네이티브 광고 <!-- {docsify-ignore} -->
+
+Android Adapter는 이미지·동영상 네이티브 광고를 지원합니다. AppLovin MAX의 Manual 네이티브 방식을 사용하는 경우 아래 내용을 확인해 주세요.
+
+- `MaxNativeAdViewBinder`에 CTA 버튼과 미디어 영역 ID를 **반드시 지정**해 주세요.
+- 광고를 로드할 때마다 `MaxNativeAdView`를 새로 만들고, 이전 광고는 `destroy()`로 해제해 주세요. 뷰를 재사용하면 CTA 클릭이 동작하지 않을 수 있습니다.
+- 동영상은 음소거 상태로 반복 재생되며, 좌측 하단 버튼으로 소리를 켤 수 있습니다.
+- 동영상 광고가 절반 넘게 가려지거나 앱이 백그라운드로 가면 일시 정지합니다.
